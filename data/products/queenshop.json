@@ -3351,7 +3351,18 @@
       "sold": null,
       "firstSeen": "2026-11-27",
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_06010520.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021812": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021812",
+      "name": "棉花糖 植絨小花蛋糕網紗長裙 三色售 S/M/L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021812",
+      "price": 850,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/03021812/03021812-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-11-29",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_03021812.jpg"
     }
   },
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }
