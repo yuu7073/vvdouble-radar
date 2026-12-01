@@ -2698,7 +2698,260 @@
       "firstSeen": "2026-11-23",
       "thumb": "img/airspace/TW2640229008.webp",
       "priceChanged": "2026-11-27"
+    },
+    "TW2641829020": {
+      "id": "TW2641829020",
+      "name": "下襬撞色麻花翻領排扣落肩長袖短版毛衣",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641829020/035",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641829020/7388a8b3-deda-4b47-ab93-0b846f8bcedd.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641829020.webp"
+    },
+    "TW2641829016": {
+      "id": "TW2641829016",
+      "name": "一字領絨布肩帶裝飾扣仿貂毛長袖寬版毛衣",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641829016/002",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641829016/8d81b7a9-be13-4622-9160-6dd62a5e631a.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641829016.webp"
+    },
+    "TW2641827001": {
+      "id": "TW2641827001",
+      "name": "珍珠點綴木耳邊羅紋綁帶針織衫細肩帶背心套裝",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641827001/996",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641827001/072cc76a-208b-4155-8e93-0fc1d99fc876.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641827001.webp"
+    },
+    "TW2641826008": {
+      "id": "TW2641826008",
+      "name": "翻領雙口袋羊羔毛內裡縮褶下擺寬版皮質外套",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641826008/017",
+      "price": 1680,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641826008/5b7ef0fa-2b57-4dcd-ad23-ea13432a2651.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641826008.webp"
+    },
+    "TW2641826006": {
+      "id": "TW2641826006",
+      "name": "橫條紋連帽排扣落肩長版針織外套",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641826006/210",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641826006/f7e7dec8-2aed-4054-81c5-f81e4300a8e1.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641826006.webp"
+    },
+    "TW2641824006": {
+      "id": "TW2641824006",
+      "name": "假兩件立領背心寬V領後綁帶長袖仿貂毛針織短洋裝",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641824006/006",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641824006/a278d560-d96b-4a4f-9879-5bf56a5c99fe.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641824006.webp"
+    },
+    "TW2641823005": {
+      "id": "TW2641823005",
+      "name": "【舒彈美型發熱】高腰V型斜紋磨毛寬褲",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641823005/002",
+      "price": 1080,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641823005/6776fc29-be6a-42f8-8468-50e8f7a97523.gif",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641823005.gif"
+    },
+    "TW2641823004": {
+      "id": "TW2641823004",
+      "name": "霧光皮質短褲",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641823004/017",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641823004/e69a4fff-6a0f-4b36-bc6b-13e4baee6655.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641823004.webp"
+    },
+    "TW2641822006": {
+      "id": "TW2641822006",
+      "name": "【舒彈美型發熱】高腰V型斜紋磨毛長裙",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641822006/001",
+      "price": 1080,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641822006/9613c797-e131-4297-9775-5d6fe7293518.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641822006.webp"
+    },
+    "TW2641821017": {
+      "id": "TW2641821017",
+      "name": "蕾絲花邊一字領細肩帶抓皺長袖短版上衣(附胸墊)",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641821017/035",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641821017/45a0987e-b529-4031-b99a-3a172e44c73a.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641821017.webp"
+    },
+    "TW2641821016": {
+      "id": "TW2641821016",
+      "name": "側抽繩抓皺長袖羅紋襯衫",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2641821016/210",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2641821016/e5941cc5-c12f-4f0a-9888-54c0dcc6fc6f.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2641821016.webp"
+    },
+    "TW2640729015": {
+      "id": "TW2640729015",
+      "name": "圓領毛絨織紋落肩長袖長版毛衣",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640729015/002",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640729015/e289ac31-c73d-43ca-bb24-a3f680430191.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640729015.webp"
+    },
+    "TW2640729012": {
+      "id": "TW2640729012",
+      "name": "寬圓領菱格紋落肩長袖寬版毛衣",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640729012/003",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640729012/8a7168c6-f81c-40e3-a7e2-875219672672.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640729012.webp"
+    },
+    "TW2640729011": {
+      "id": "TW2640729011",
+      "name": "V領蕾絲飾邊排扣長袖短版合身針織開襟衫",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640729011/002",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640729011/83d4a267-97f9-4b6b-8e57-ca13625fddd6.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640729011.webp"
+    },
+    "TW2640727002": {
+      "id": "TW2640727002",
+      "name": "兩件式水手領長袖短版針織外套背心套裝",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640727002/008",
+      "price": 1180,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640727002/248884da-6a50-464e-ae2b-25fa95ebed36.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640727002.webp"
+    },
+    "TW2640726006": {
+      "id": "TW2640726006",
+      "name": "立領拉鍊落肩長袖寬短版毛毛外套",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640726006/015",
+      "price": 1680,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640726006/94b41d19-c3fe-4342-b209-f5dfdab2a3b9.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640726006.webp"
+    },
+    "TW2640724004": {
+      "id": "TW2640724004",
+      "name": "反摺高領挖肩T字美背長袖寬版麻花針織短洋裝",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640724004/010",
+      "price": 1180,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640724004/f9780d35-b667-499c-b588-b169fc4a7b62.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640724004.webp"
+    },
+    "TW2640723010": {
+      "id": "TW2640723010",
+      "name": "蕾絲拼接腰頭中腰棉質直筒長褲",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640723010/002",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640723010/0375ccc6-36f5-4ff2-b71b-63e88db9abb3.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640723010.webp"
+    },
+    "TW2640723009": {
+      "id": "TW2640723009",
+      "name": "中腰雙扣合身斜紋短褲",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640723009/008",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640723009/96cff1b4-d96f-4e47-b1a7-ce1ee873c864.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640723009.webp"
+    },
+    "TW2640721015": {
+      "id": "TW2640721015",
+      "name": "方領勾扣長袖短版合身羅紋針織衫",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640721015/210",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640721015/c928b4fd-a7c9-457e-b8c1-e97d32c7ede0.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640721015.webp"
+    },
+    "TW2640721014": {
+      "id": "TW2640721014",
+      "name": "尖領排扣後褶長袖短版斜紋襯衫外套",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640721014/002",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640721014/b58c36a4-35f4-47a7-a113-b7c66079dd4e.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640721014.webp"
+    },
+    "TW2640129021": {
+      "id": "TW2640129021",
+      "name": "2 WAY一字領愛心雪花緹花長袖寬版毛衣(附毛絨領圍)",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640129021/180",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640129021/d4c1d39e-3605-4416-8e32-f607d9963057.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640129021.webp"
+    },
+    "TW2640129019": {
+      "id": "TW2640129019",
+      "name": "高領交疊連袖短版針織罩衫",
+      "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2640129019/180",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://images.airspaceonline.com/photo/2640129019/35d601d0-56d6-46da-8238-4d28702516bd.webp",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/airspace/TW2640129019.webp"
     }
   },
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-12-02"
 }

@@ -1,0 +1,32 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.gif",
+    "mobile": "banners/01-m.gif",
+    "pcUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/64245a7c-ed1e-458c-a8d8-1719a1a27c2c.gif",
+    "mobileUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/5207c0cc-a2e9-4e2b-91de-94cd8c3f648e.gif",
+    "link": "https://www.pazzo.com.tw/tag/20261130new",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.jpg",
+    "mobile": "banners/02-m.jpg",
+    "pcUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/a5b749ed-0458-4329-a396-e1abb58c2900.jpg",
+    "mobileUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/0f3f429e-39f3-4002-8a13-10f7eba411d6.jpg",
+    "link": "https://www.pazzo.com.tw/zh-tw/category/shop/bkpants",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.jpg",
+    "mobile": "banners/03-m.jpg",
+    "pcUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/a2ed320b-37ca-405e-afb4-f456ef5f0946.jpg",
+    "mobileUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/63b8a65b-8241-41fa-836d-5e6d7983ce4a.jpg",
+    "link": "https://www.pazzo.com.tw/tag/2026lace",
+    "text": "",
+    "alt": ""
+  }
+]

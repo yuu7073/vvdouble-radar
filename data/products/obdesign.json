@@ -70,12 +70,13 @@
       "id": "8981109",
       "name": "多色系．保暖包芯紗高領坑條針織上衣",
       "url": "https://www.obdesign.com.tw/SalePage/Index/8981109",
-      "price": 299,
+      "price": 399,
       "origPrice": 399,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/8981109/0/639279720051900000?v=1",
       "sold": null,
       "firstSeen": "2026-11-02",
-      "thumb": "img/obdesign/8981109.jpg"
+      "thumb": "img/obdesign/8981109.jpg",
+      "priceChanged": "2026-12-02"
     },
     "8981137": {
       "id": "8981137",
@@ -110,6 +111,39 @@
       "firstSeen": "2026-11-02",
       "thumb": "img/obdesign/8981439.jpg"
     },
+    "8989051": {
+      "id": "8989051",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/8989051",
+      "price": 780,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/8989051.jpg"
+    },
+    "9004495": {
+      "id": "9004495",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/9004495",
+      "price": 599,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/9004495.jpg"
+    },
+    "9005743": {
+      "id": "9005743",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/9005743",
+      "price": 599,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/9005743.jpg"
+    },
     "9006162": {
       "id": "9006162",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
@@ -131,6 +165,17 @@
       "sold": null,
       "firstSeen": "2026-09-29",
       "thumb": "img/obdesign/9006714.jpg"
+    },
+    "9008931": {
+      "id": "9008931",
+      "name": "PLUS+長纖腿．高腰牛仔喇叭褲(短版/一般/加長)",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/9008931",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/9008931/0/639267666042230000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/9008931.jpg"
     },
     "9015612": {
       "id": "9015612",
@@ -186,6 +231,17 @@
       "sold": null,
       "firstSeen": "2026-11-02",
       "thumb": "img/obdesign/9761557.jpg"
+    },
+    "9778569": {
+      "id": "9778569",
+      "name": "PLUS+長纖腿．高腰牛仔喇叭褲(短版/一般/加長)",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/9778569",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/9778569/0/639267666071400000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/9778569.jpg"
     },
     "10138205": {
       "id": "10138205",
@@ -351,6 +407,17 @@
       "sold": null,
       "firstSeen": "2026-10-22",
       "thumb": "img/obdesign/10506367.jpg"
+    },
+    "10526652": {
+      "id": "10526652",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/10526652",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/10526652.jpg"
     },
     "10546122": {
       "id": "10546122",
@@ -840,12 +907,13 @@
       "id": "11255102",
       "name": "舒適圓領針織寬袖毛衣",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11255102",
-      "price": 499,
+      "price": 599,
       "origPrice": 599,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/11255102/0/639280590067730000?v=1",
       "sold": null,
       "firstSeen": "2026-11-02",
-      "thumb": "img/obdesign/11255102.jpg"
+      "thumb": "img/obdesign/11255102.jpg",
+      "priceChanged": "2026-12-02"
     },
     "11255109": {
       "id": "11255109",
@@ -1160,6 +1228,28 @@
       "firstSeen": "2026-11-02",
       "thumb": "img/obdesign/11326994.jpg"
     },
+    "11341587": {
+      "id": "11341587",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/11341587",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/11341587.jpg"
+    },
+    "11341590": {
+      "id": "11341590",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/11341590",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/11341590.jpg"
+    },
     "11362741": {
       "id": "11362741",
       "name": "棉質光澤感撞色英文刺繡寬鬆大學T",
@@ -1404,6 +1494,17 @@
       "firstSeen": "2026-10-05",
       "thumb": "img/obdesign/11402897.jpg"
     },
+    "11422123": {
+      "id": "11422123",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/11422123",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/11422123.jpg"
+    },
     "11422126": {
       "id": "11422126",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
@@ -1415,6 +1516,17 @@
       "firstSeen": "2026-11-10",
       "thumb": "img/obdesign/11422126.jpg",
       "priceChanged": "2026-11-13"
+    },
+    "11422129": {
+      "id": "11422129",
+      "name": "雲朵自訂款-荷葉方領裝飾釦長袖上衣",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/11422129",
+      "price": 599,
+      "origPrice": 699,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/11422129/0/639267702054100000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/11422129.jpg"
     },
     "11422132": {
       "id": "11422132",
@@ -1437,6 +1549,17 @@
       "sold": null,
       "firstSeen": "2026-11-09",
       "thumb": "img/obdesign/11422134.jpg"
+    },
+    "11422148": {
+      "id": "11422148",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/11422148",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/11422148.jpg"
     },
     "11434207": {
       "id": "11434207",
@@ -6885,7 +7008,502 @@
       "sold": null,
       "firstSeen": "2026-11-23",
       "thumb": "img/obdesign/12327626.jpg"
+    },
+    "12345548": {
+      "id": "12345548",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345548",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345548.jpg"
+    },
+    "12345549": {
+      "id": "12345549",
+      "name": "假兩件拼接條紋襯衫領巾設計長袖上衣",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345549",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345549/0/639315942406000000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345549.jpg"
+    },
+    "12345550": {
+      "id": "12345550",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345550",
+      "price": 599,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345550.jpg"
+    },
+    "12345551": {
+      "id": "12345551",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345551",
+      "price": 899,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345551.jpg"
+    },
+    "12345552": {
+      "id": "12345552",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345552",
+      "price": 899,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345552.jpg"
+    },
+    "12345553": {
+      "id": "12345553",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345553",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345553.jpg"
+    },
+    "12345554": {
+      "id": "12345554",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345554",
+      "price": 999,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345554.jpg"
+    },
+    "12345555": {
+      "id": "12345555",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345555",
+      "price": 299,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345555.jpg"
+    },
+    "12345556": {
+      "id": "12345556",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345556",
+      "price": 499,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345556.jpg"
+    },
+    "12345557": {
+      "id": "12345557",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345557",
+      "price": 499,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345557.jpg"
+    },
+    "12345558": {
+      "id": "12345558",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345558",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345558.jpg"
+    },
+    "12345560": {
+      "id": "12345560",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345560",
+      "price": 499,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345560.jpg"
+    },
+    "12345561": {
+      "id": "12345561",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345561",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345561.jpg"
+    },
+    "12345562": {
+      "id": "12345562",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345562",
+      "price": 399,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345562.jpg"
+    },
+    "12345563": {
+      "id": "12345563",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345563",
+      "price": 499,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345563.jpg"
+    },
+    "12345564": {
+      "id": "12345564",
+      "name": "下襬鬆緊打摺袖圓領長袖上衣(附別針)",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345564",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345564/0/639315942294230000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345564.jpg"
+    },
+    "12345565": {
+      "id": "12345565",
+      "name": "純色抽繩排釦落肩寬鬆大學T",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345565",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345565/0/639315942473570000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345565.jpg"
+    },
+    "12345566": {
+      "id": "12345566",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345566",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345566.jpg"
+    },
+    "12345567": {
+      "id": "12345567",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345567",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345567.jpg"
+    },
+    "12345568": {
+      "id": "12345568",
+      "name": "真兩件點點綁帶多穿式荷葉領長袖上衣",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345568",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345568/0/639315942315270000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345568.jpg"
+    },
+    "12345569": {
+      "id": "12345569",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345569",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345569.jpg"
+    },
+    "12345570": {
+      "id": "12345570",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345570",
+      "price": 880,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345570.jpg"
+    },
+    "12345571": {
+      "id": "12345571",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345571",
+      "price": 899,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345571.jpg"
+    },
+    "12345572": {
+      "id": "12345572",
+      "name": "神超值．彈力修身側線腰鬆緊合身牛仔褲",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345572",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345572/0/639315942321970000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345572.jpg"
+    },
+    "12345573": {
+      "id": "12345573",
+      "name": "神超值．彈力保暖內磨毛顯瘦合身牛仔褲",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345573",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345573/0/639315942307330000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345573.jpg"
+    },
+    "12345574": {
+      "id": "12345574",
+      "name": "神超值．彈力腰頭內鬆緊立體剪裁喇叭牛仔褲",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345574",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345574/0/639315942337570000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345574.jpg"
+    },
+    "12345575": {
+      "id": "12345575",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345575",
+      "price": 1280,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104535/ratioOneToOne/639316310524554290?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345575.jpg"
+    },
+    "12345576": {
+      "id": "12345576",
+      "name": "保暖雙口袋連帽羽絨背心外套",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345576",
+      "price": 899,
+      "origPrice": 1080,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345576/0/639315942391530000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345576.jpg"
+    },
+    "12345577": {
+      "id": "12345577",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345577",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104535/ratioOneToOne/639316310524554290?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345577.jpg"
+    },
+    "12345578": {
+      "id": "12345578",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345578",
+      "price": 399,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345578.jpg"
+    },
+    "12345579": {
+      "id": "12345579",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345579",
+      "price": 699,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345579.jpg"
+    },
+    "12345580": {
+      "id": "12345580",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345580",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345580.jpg"
+    },
+    "12345581": {
+      "id": "12345581",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345581",
+      "price": 899,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345581.jpg"
+    },
+    "12345582": {
+      "id": "12345582",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345582",
+      "price": 899,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345582.jpg"
+    },
+    "12345583": {
+      "id": "12345583",
+      "name": "純棉立體毛絨臘腸狗印花長版長袖上衣",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345583",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345583/0/639315942412630000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345583.jpg"
+    },
+    "12345584": {
+      "id": "12345584",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345584",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345584.jpg"
+    },
+    "12345586": {
+      "id": "12345586",
+      "name": "棉質格紋小花拼貼寬鬆大學T",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345586",
+      "price": 699,
+      "origPrice": 880,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345586/0/639315942271770000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345586.jpg"
+    },
+    "12345587": {
+      "id": "12345587",
+      "name": "棉質花朵繡花休閒短版T",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345587",
+      "price": 699,
+      "origPrice": 799,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12345587/0/639315942375330000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345587.jpg"
+    },
+    "12345588": {
+      "id": "12345588",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345588",
+      "price": 999,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345588.jpg"
+    },
+    "12345589": {
+      "id": "12345589",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345589",
+      "price": 899,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345589.jpg"
+    },
+    "12345590": {
+      "id": "12345590",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345590",
+      "price": 1099,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345590.jpg"
+    },
+    "12345591": {
+      "id": "12345591",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345591",
+      "price": 799,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104533/ratioOneToOne/639316309839793150?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345591.jpg"
+    },
+    "12345592": {
+      "id": "12345592",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345592",
+      "price": 599,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345592.jpg"
+    },
+    "12345593": {
+      "id": "12345593",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345593",
+      "price": 999,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104535/ratioOneToOne/639316310524554290?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345593.jpg"
+    },
+    "12345594": {
+      "id": "12345594",
+      "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12345594",
+      "price": 999,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104535/ratioOneToOne/639316310524554290?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/obdesign/12345594.jpg"
     }
   },
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-12-02"
 }

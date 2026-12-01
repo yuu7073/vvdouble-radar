@@ -15,12 +15,13 @@
       "id": "15202",
       "name": "UCLA小熊系列造型貼紙(不單售)",
       "url": "https://www.pazzo.com.tw/en-us/market/n/15202?c=33993",
-      "price": 390,
+      "price": 290,
       "origPrice": null,
       "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/7ddeed4b-0f4e-49e7-96c6-6be2d8741046_w886_h1128.jpg",
       "sold": null,
       "firstSeen": "2026-10-12",
-      "thumb": "img/pazzo/15202.jpg"
+      "thumb": "img/pazzo/15202.jpg",
+      "priceChanged": "2026-12-02"
     },
     "15205": {
       "id": "15205",
@@ -630,6 +631,28 @@
       "firstSeen": "2026-10-19",
       "thumb": "img/pazzo/25836.jpg"
     },
+    "25839": {
+      "id": "25839",
+      "name": "Monchhichi 小熊毛絨吊飾零錢包",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25839?c=58117",
+      "price": 490,
+      "origPrice": 590,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/841967d1-a94b-47c5-806e-4099e635b46c_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25839.jpg"
+    },
+    "25840": {
+      "id": "25840",
+      "name": "Monchhichi 小熊毛絨收納包",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25840?c=58116",
+      "price": 590,
+      "origPrice": 690,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/155872a0-6b24-4056-bb56-28fde392a85d_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25840.jpg"
+    },
     "25841": {
       "id": "25841",
       "name": "品牌LOGO刺繡針織褲襪",
@@ -916,6 +939,17 @@
       "firstSeen": "2026-10-19",
       "thumb": "img/pazzo/25874.jpg"
     },
+    "25875": {
+      "id": "25875",
+      "name": "Monchhichi 小熊造型毛絨束口袋",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25875?c=58206",
+      "price": 490,
+      "origPrice": 590,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/aae7ab1d-c9e3-4ffc-9120-aa1babec8e12_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25875.jpg"
+    },
     "25877": {
       "id": "25877",
       "name": "暈染花朵透肌網紗上衣",
@@ -1059,6 +1093,17 @@
       "firstSeen": "2026-10-27",
       "thumb": "img/pazzo/25896.jpg"
     },
+    "25898": {
+      "id": "25898",
+      "name": "Monchhichi 小熊兩件式上衣(短袖+長袖)",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25898?c=58257",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/d222081b-98b0-4a66-a9a7-6c76248d7220_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25898.jpg"
+    },
     "25899": {
       "id": "25899",
       "name": "V領袖抽皺造型大學TEE",
@@ -1125,6 +1170,17 @@
       "firstSeen": "2026-11-09",
       "thumb": "img/pazzo/25908.jpg"
     },
+    "25909": {
+      "id": "25909",
+      "name": "Monchhichi 角色印花大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25909?c=58281",
+      "price": 790,
+      "origPrice": 1290,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/ee210810-2318-4b74-9514-f01847eca5cd_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25909.jpg"
+    },
     "25910": {
       "id": "25910",
       "name": "NEW BALANCE 204L運動鞋",
@@ -1135,6 +1191,28 @@
       "sold": null,
       "firstSeen": "2026-11-16",
       "thumb": "img/pazzo/25910.jpg"
+    },
+    "25913": {
+      "id": "25913",
+      "name": "Monchhichi 三隻小熊鯊魚夾",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25913?c=58291",
+      "price": 299,
+      "origPrice": 490,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/476b6f55-c496-47d0-ab22-adb42ba6d79f_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25913.jpg"
+    },
+    "25914": {
+      "id": "25914",
+      "name": "Monchhichi 小熊毛絨娃娃吊飾包",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25914?c=58295",
+      "price": 490,
+      "origPrice": 590,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/f928bdd7-963c-4116-a17c-1c86d41bd0c0_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25914.jpg"
     },
     "25915": {
       "id": "25915",
@@ -1334,6 +1412,17 @@
       "firstSeen": "2026-11-23",
       "thumb": "img/pazzo/25938.jpg"
     },
+    "25939": {
+      "id": "25939",
+      "name": "Monchhichi 角色印花連帽抽繩上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25939?c=58365",
+      "price": 1190,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/48090e72-0594-4e5f-a2d9-98c128f2de7a_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25939.jpg"
+    },
     "25940": {
       "id": "25940",
       "name": "MIT舒適雲朵鬆緊抽繩長褲(厚磅)",
@@ -1366,6 +1455,17 @@
       "sold": null,
       "firstSeen": "2026-11-09",
       "thumb": "img/pazzo/25945.jpg"
+    },
+    "25946": {
+      "id": "25946",
+      "name": "Monchhichi 水洗感斜紋包包",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25946?c=58384",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/fa33027c-2089-4f96-b117-1db159f591db_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25946.jpg"
     },
     "25951": {
       "id": "25951",
@@ -1421,6 +1521,17 @@
       "sold": null,
       "firstSeen": "2026-11-02",
       "thumb": "img/pazzo/25955.jpg"
+    },
+    "25956": {
+      "id": "25956",
+      "name": "Monchhichi 滿版印花兩件式上衣(背心+長袖)",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25956?c=58402",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/d6ec5002-a717-48f4-8031-12e4cd674678_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25956.jpg"
     },
     "25957": {
       "id": "25957",
@@ -1488,6 +1599,61 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/pazzo/25967.jpg"
     },
+    "25985": {
+      "id": "25985",
+      "name": "Monchhichi 三隻小熊印花大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25985?c=58461",
+      "price": 790,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/d9c4c6d6-d2cf-4a38-9409-3af35199a129_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25985.jpg"
+    },
+    "25987": {
+      "id": "25987",
+      "name": "Monchhichi 小熊造型圈圈紗針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25987?c=58463",
+      "price": 1490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/a9b5ee27-7ed0-49c4-a977-e4c0ec49a433_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25987.jpg"
+    },
+    "25997": {
+      "id": "25997",
+      "name": "Monchhichi 小熊毛絨手提包",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25997?c=58486",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/99e21d17-c12d-4a7e-b982-d2e76bf8311e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/25997.jpg"
+    },
+    "26022": {
+      "id": "26022",
+      "name": "Monchhichi 刺繡針織飛行毛帽",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26022?c=58548",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/17cf8845-5d27-4d8d-99e2-59c9a185371f_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/26022.jpg"
+    },
+    "26023": {
+      "id": "26023",
+      "name": "Monchhichi 三隻小熊造型立體髮夾(三入組)",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26023?c=58554",
+      "price": 390,
+      "origPrice": 490,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/f5bd3120-b9dc-4aa1-83ce-124f317e3e20_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/26023.jpg"
+    },
     "26024": {
       "id": "26024",
       "name": "微彈薄刷毛牛仔長褲",
@@ -1498,7 +1664,18 @@
       "sold": null,
       "firstSeen": "2026-11-23",
       "thumb": "img/pazzo/26024.jpg"
+    },
+    "26037": {
+      "id": "26037",
+      "name": "Monchhichi 混紗針織雙拉鍊外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26037?c=58588",
+      "price": 1490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/1a01397a-1a01-4de7-a9a5-45dbeea52ee9_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-02",
+      "thumb": "img/pazzo/26037.jpg"
     }
   },
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-02"
 }
