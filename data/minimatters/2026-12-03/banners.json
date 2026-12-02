@@ -1,0 +1,22 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.jpg",
+    "mobile": "banners/01-m.jpg",
+    "pcUrl": "https://photo.minimatters.com.tw/Photo/H/833c8d1a-ee82-4713-8744-03bc119dfbff.jpg",
+    "mobileUrl": "https://photo.minimatters.com.tw/Photo/H/2194473b-3c19-4b20-8335-7e0c4ae5161a.jpg",
+    "link": "",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "",
+    "mobile": "",
+    "pcUrl": "https://photo.minimatters.com.tw/Photo/H/652c7487-ba3f-4f65-8935-c01299552b39.gif",
+    "mobileUrl": "https://photo.minimatters.com.tw/Photo/H/501777fd-ee35-4488-a2ed-8fa7ffe6acba.gif",
+    "link": "",
+    "text": "",
+    "alt": ""
+  }
+]

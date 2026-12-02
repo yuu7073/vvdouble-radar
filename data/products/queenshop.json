@@ -3725,7 +3725,62 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01025929.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200129": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200129",
+      "name": "棉花糖 V領荷葉綁帶罩衫背心 三色售 S-L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200129",
+      "price": 590,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200129/01200129-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-03",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200129.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013623": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013623",
+      "name": "簡約條紋配色排釦針織上衣外套 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013623",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01013623/01013623-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-03",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013623.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01111061": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01111061",
+      "name": "CLUB BABO 格紋貼布繡連帽衛衣",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01111061",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01111061/01111061-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-03",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01111061.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=02080333": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=02080333",
+      "name": "方格花花造型舖棉背心 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=02080333",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/02080333/02080333-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-03",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_02080333.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01087405": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01087405",
+      "name": "棉花糖 格紋蛋糕網紗細肩長洋裝 兩色售 S-L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01087405",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01087405/01087405-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-03",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01087405.jpg"
     }
   },
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-03"
 }
