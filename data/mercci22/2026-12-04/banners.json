@@ -1,0 +1,32 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.gif",
+    "mobile": "banners/01-m.gif",
+    "pcUrl": "https://pics.mercci22.tw/img/mainpage/2026SS/index/113026/b-03.gif",
+    "mobileUrl": "https://pics.mercci22.tw/img/mainpage/2026SS/index/113026/a-01s.gif",
+    "link": "https://www.mercci22.com/zh-tw/recent?index_bn_tracking=WEB&113026_b-03_c",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.jpg",
+    "mobile": "banners/02-m.jpg",
+    "pcUrl": "https://pics.mercci22.tw/img/mainpage/2026SS/index/113026/b-01.jpg",
+    "mobileUrl": "https://pics.mercci22.tw/img/mainpage/2026SS/index/113026/b-01s.jpg",
+    "link": "https://www.mercci22.com/zh-tw/recent?index_bn_tracking=WEB&113026_b-01_c",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.jpg",
+    "mobile": "banners/03-m.jpg",
+    "pcUrl": "https://pics.mercci22.tw/img/mainpage/2026SS/index/113026/b-02.jpg",
+    "mobileUrl": "https://pics.mercci22.tw/img/mainpage/2026SS/index/113026/b-02s.jpg",
+    "link": "https://www.mercci22.com/zh-tw/recent?index_bn_tracking=WEB&113026_b-02_c",
+    "text": "",
+    "alt": ""
+  }
+]
