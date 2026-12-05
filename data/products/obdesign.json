@@ -70,13 +70,13 @@
       "id": "8981109",
       "name": "多色系．保暖包芯紗高領坑條針織上衣",
       "url": "https://www.obdesign.com.tw/SalePage/Index/8981109",
-      "price": 399,
+      "price": 277,
       "origPrice": 399,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/8981109/0/639279720051900000?v=1",
       "sold": null,
       "firstSeen": "2026-11-02",
       "thumb": "img/obdesign/8981109.jpg",
-      "priceChanged": "2026-12-02"
+      "priceChanged": "2026-12-05"
     },
     "8981137": {
       "id": "8981137",
@@ -115,12 +115,13 @@
       "id": "8989051",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/8989051",
-      "price": 780,
+      "price": 658,
       "origPrice": null,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
       "sold": null,
       "firstSeen": "2026-12-02",
-      "thumb": "img/obdesign/8989051.jpg"
+      "thumb": "img/obdesign/8989051.jpg",
+      "priceChanged": "2026-12-05"
     },
     "9004495": {
       "id": "9004495",
@@ -907,13 +908,13 @@
       "id": "11255102",
       "name": "舒適圓領針織寬袖毛衣",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11255102",
-      "price": 599,
+      "price": 477,
       "origPrice": 599,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/11255102/0/639280590067730000?v=1",
       "sold": null,
       "firstSeen": "2026-11-02",
       "thumb": "img/obdesign/11255102.jpg",
-      "priceChanged": "2026-12-02"
+      "priceChanged": "2026-12-05"
     },
     "11255109": {
       "id": "11255109",
@@ -1554,12 +1555,13 @@
       "id": "11422148",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11422148",
-      "price": 699,
+      "price": 577,
       "origPrice": null,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/104543/ratioOneToOne/639316330509489540?v=1",
       "sold": null,
       "firstSeen": "2026-12-02",
-      "thumb": "img/obdesign/11422148.jpg"
+      "thumb": "img/obdesign/11422148.jpg",
+      "priceChanged": "2026-12-05"
     },
     "11434207": {
       "id": "11434207",
@@ -7505,5 +7507,5 @@
       "thumb": "img/obdesign/12345594.jpg"
     }
   },
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-05"
 }

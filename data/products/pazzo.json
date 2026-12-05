@@ -1632,6 +1632,17 @@
       "firstSeen": "2026-12-02",
       "thumb": "img/pazzo/25997.jpg"
     },
+    "26012": {
+      "id": "26012",
+      "name": "Monchhichi 珊瑚絨條紋長褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26012?c=58524",
+      "price": 1290,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/910ff8d2-1f18-4b2b-9745-efbc2821e9ab_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-05",
+      "thumb": "img/pazzo/26012.jpg"
+    },
     "26022": {
       "id": "26022",
       "name": "Monchhichi 刺繡針織飛行毛帽",
@@ -1677,5 +1688,5 @@
       "thumb": "img/pazzo/26037.jpg"
     }
   },
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-05"
 }
