@@ -4071,7 +4071,40 @@
       "sold": "359",
       "firstSeen": "2026-12-05",
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_item1_11_item2_00_item3_QS_SaleID_01060094_Page_1.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013666": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013666",
+      "name": "Flobii 配色花花刺繡針織毛衣 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013666",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01013666/01013666-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-06",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013666.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200290": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200290",
+      "name": "休閒條紋寬版長袖圓領上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200290",
+      "price": 490,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200290/01200290-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-06",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200290.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200289": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200289",
+      "name": "條紋腰綁帶合身長袖上衣 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200289",
+      "price": 550,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200289/01200289-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-06",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200289.jpg"
     }
   },
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }

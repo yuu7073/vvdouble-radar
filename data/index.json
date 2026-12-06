@@ -888,6 +888,17 @@
               "主題專區"
             ]
           }
+        },
+        {
+          "date": "2026-12-06",
+          "changed": false,
+          "qM": 0,
+          "fingerprint": "445c0b0f5800cb4a",
+          "newProducts": 0,
+          "bannerCount": 3,
+          "title": "PAZZO 生活好感衣著",
+          "newPageUrl": "https://www.pazzo.com.tw/recent",
+          "qPc": 0
         }
       ]
     },
@@ -1837,6 +1848,17 @@
         },
         {
           "date": "2026-12-05",
+          "changed": false,
+          "qM": 0,
+          "fingerprint": "780db053deed2f96",
+          "newProducts": 0,
+          "bannerCount": 6,
+          "title": "MEIER.Q 打造簡約永恆感",
+          "newPageUrl": "https://www.meierq.com/zh-tw/tag/newin",
+          "qPc": 0
+        },
+        {
+          "date": "2026-12-06",
           "changed": false,
           "qM": 0,
           "fingerprint": "780db053deed2f96",
@@ -2829,6 +2851,17 @@
           "title": "Mercci22 打造多元質感穿搭",
           "newPageUrl": "https://www.mercci22.com/recent",
           "qPc": 0
+        },
+        {
+          "date": "2026-12-06",
+          "changed": false,
+          "qM": 0,
+          "fingerprint": "8edf0f1bbfe5e3b8",
+          "newProducts": 0,
+          "bannerCount": 3,
+          "title": "Mercci22 打造多元質感穿搭",
+          "newPageUrl": "https://www.mercci22.com/recent",
+          "qPc": 0
         }
       ]
     },
@@ -3583,6 +3616,18 @@
           "title": "AIR SPACE",
           "newPageUrl": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space?isnewarrival=true",
           "qPc": 0
+        },
+        {
+          "date": "2026-12-06",
+          "changed": true,
+          "qM": 0,
+          "fingerprint": "879b2bb79fd3ef2c",
+          "newProducts": 0,
+          "bannerCount": 4,
+          "title": "AIR SPACE",
+          "newPageUrl": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space?isnewarrival=true",
+          "qPc": 0,
+          "dir": "airspace/2026-12-06"
         }
       ]
     },
@@ -4431,6 +4476,17 @@
           "date": "2026-12-05",
           "changed": false,
           "qM": 1,
+          "fingerprint": "952d9a862e20aedb",
+          "newProducts": 0,
+          "bannerCount": 5,
+          "title": "Poly Lulu丨BEAUTY HAS NO SIZE 中大尺碼女裝",
+          "newPageUrl": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2611270004&actno=26112701",
+          "qPc": 0
+        },
+        {
+          "date": "2026-12-06",
+          "changed": false,
+          "qM": 0,
           "fingerprint": "952d9a862e20aedb",
           "newProducts": 0,
           "bannerCount": 5,
@@ -5320,6 +5376,17 @@
         },
         {
           "date": "2026-12-05",
+          "changed": false,
+          "qM": 0,
+          "fingerprint": "d019221277de8d75",
+          "newProducts": 0,
+          "bannerCount": 2,
+          "title": "mini matters | 即便微小也很重要",
+          "newPageUrl": "https://www.minimatters.com.tw/productlist?other=newarrival",
+          "qPc": 0
+        },
+        {
+          "date": "2026-12-06",
           "changed": false,
           "qM": 0,
           "fingerprint": "d019221277de8d75",
@@ -6456,6 +6523,26 @@
               "限時",
               "件數折扣",
               "滿額折扣"
+            ]
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "changed": true,
+          "qM": 0,
+          "fingerprint": "f2b866da887f8a35",
+          "newProducts": 0,
+          "bannerCount": 8,
+          "title": "OB嚴選｜高CP值人氣熱銷服飾，流行服飾品牌",
+          "newPageUrl": "https://www.obdesign.com.tw/v2/official/SalePageCategory/487941",
+          "qPc": 0,
+          "dir": "obdesign/2026-12-06",
+          "ai": {
+            "campaign": "雙12年終壓軸超級sale",
+            "tags": [
+              "限時",
+              "件數折扣",
+              "滿額贈"
             ]
           }
         }
@@ -7794,6 +7881,26 @@
               "滿額贈"
             ]
           }
+        },
+        {
+          "date": "2026-12-06",
+          "changed": true,
+          "qM": 2,
+          "fingerprint": "29ca9a365f56c17a",
+          "newProducts": 3,
+          "bannerCount": 5,
+          "title": "QUEEN SHOP",
+          "newPageUrl": "https://www.queenshop.com.tw/zh-TW/QueenShop/ProductList?item1=00",
+          "qPc": 2,
+          "dir": "queenshop/2026-12-06",
+          "ai": {
+            "campaign": "日本一號店盛大開幕",
+            "tags": [
+              "限時",
+              "滿額折扣",
+              "滿額贈"
+            ]
+          }
         }
       ]
     },
@@ -8465,6 +8572,16 @@
           "title": "UNIQLO網路旗艦店 首頁 - UNIQLO台灣",
           "newPageUrl": "",
           "qPc": 0
+        },
+        {
+          "date": "2026-12-06",
+          "changed": false,
+          "fingerprint": "6af5bab66ff7a21c",
+          "newProducts": 0,
+          "bannerCount": 0,
+          "title": "UNIQLO網路旗艦店 首頁 - UNIQLO台灣",
+          "newPageUrl": "",
+          "qPc": 0
         }
       ]
     },
@@ -8801,9 +8918,14 @@
           "date": "2026-12-05",
           "changed": false,
           "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gu-global.com/tw/zh_TW/\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "date": "2026-12-06",
+          "changed": false,
+          "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gu-global.com/tw/zh_TW/\", waiting until \"domcontentloaded\"\n"
         }
       ]
     }
   },
-  "updatedAt": "2026-12-05T09:18:22.159Z"
+  "updatedAt": "2026-12-06T09:07:50.365Z"
 }
