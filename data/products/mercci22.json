@@ -185,7 +185,7 @@
       "img": "",
       "sold": null,
       "firstSeen": "2026-09-28",
-      "priceChanged": "2026-12-04"
+      "priceChanged": "2026-12-07"
     },
     "9158": {
       "id": "9158",
@@ -1496,6 +1496,17 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/mercci22/9500.jpg"
     },
+    "9501": {
+      "id": "9501",
+      "name": "Bobby&Bella毛絨感襪子",
+      "url": "https://www.mercci22.com/en-us/market/n/9501?c=18168",
+      "price": 290,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/ef6f2387-cc0d-46b6-b69a-e81ce1a7f7bd_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9501.jpg"
+    },
     "9502": {
       "id": "9502",
       "name": "舒芙蕾合肩長袖",
@@ -1650,6 +1661,17 @@
       "firstSeen": "2026-11-02",
       "thumb": "img/mercci22/9517.jpg"
     },
+    "9519": {
+      "id": "9519",
+      "name": "V領短版羅紋針織上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9519?c=18198",
+      "price": 880,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/f8f370ef-73d0-40d2-98e7-0274f27a4dca_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9519.jpg"
+    },
     "9520": {
       "id": "9520",
       "name": "蕾絲滾邊腰抽繩上衣(Maison Wanderlust-CC聯名款)",
@@ -1671,6 +1693,28 @@
       "sold": null,
       "firstSeen": "2026-11-16",
       "thumb": "img/mercci22/9521.jpg"
+    },
+    "9522": {
+      "id": "9522",
+      "name": "V領圈圈紗排釦針織外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9522?c=18207",
+      "price": 1080,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/15073411-d717-4bef-b02f-ebd498e7cd0e_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9522.jpg"
+    },
+    "9523": {
+      "id": "9523",
+      "name": "V領坑條合身針織上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9523?c=18212",
+      "price": 780,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/eb2f14ee-393b-49e6-b1a1-329b78fe06e3_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9523.jpg"
     },
     "9526": {
       "id": "9526",
@@ -1760,6 +1804,17 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/mercci22/9533.jpg"
     },
+    "9535": {
+      "id": "9535",
+      "name": "高領細羅紋針織",
+      "url": "https://www.mercci22.com/en-us/market/n/9535?c=18238",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/523caff8-8a8f-4ff4-a74b-f8ca0c2d1e14_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9535.jpg"
+    },
     "9538": {
       "id": "9538",
       "name": "微繭型愛心口袋牛仔褲(Maison Wanderlust-CC聯名款)",
@@ -1815,6 +1870,17 @@
       "firstSeen": "2026-12-02",
       "thumb": "img/mercci22/9543.jpg"
     },
+    "9544": {
+      "id": "9544",
+      "name": "超柔軟翻領毛毛外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9544?c=18258",
+      "price": 1680,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/649dd217-f77b-40dc-a886-87eb907033f2_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9544.jpg"
+    },
     "9547": {
       "id": "9547",
       "name": "V領蕾絲拼接針織長洋裝(Maison Wanderlust-CC聯名款)",
@@ -1869,6 +1935,17 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/mercci22/9554.jpg"
+    },
+    "9558": {
+      "id": "9558",
+      "name": "大圓領合身車線上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9558?c=18285",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/b89d4f03-097f-4e3b-b0e7-0b54aec9f461_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9558.jpg"
     },
     "9561": {
       "id": "9561",
@@ -1936,6 +2013,39 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/mercci22/9574.jpg"
     },
+    "9575": {
+      "id": "9575",
+      "name": "中低腰顯瘦直筒寬褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9575?c=18318",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/9ea26b23-8b68-435c-97fe-c524ca3f93cc_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9575.jpg"
+    },
+    "9576": {
+      "id": "9576",
+      "name": "時尚羊毛大披肩",
+      "url": "https://www.mercci22.com/en-us/market/n/9576?c=18320",
+      "price": 1480,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/05b31b6b-a7f2-4a2c-b69d-f75616d29e59_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9576.jpg"
+    },
+    "9577": {
+      "id": "9577",
+      "name": "中低腰修身喇叭褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9577?c=18321",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/833d2fe1-95af-4d8f-9a2f-0d83a720d2c6_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9577.jpg"
+    },
     "9585": {
       "id": "9585",
       "name": "Bobby&Bella冬季限定毛衣(抱抱)(童)",
@@ -1946,6 +2056,17 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/mercci22/9585.jpg"
+    },
+    "9589": {
+      "id": "9589",
+      "name": "質感麂皮低跟長靴(韓國選品)",
+      "url": "https://www.mercci22.com/en-us/market/n/9589?c=18347",
+      "price": 2980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/01a06c3e-6eef-44ca-932b-c52f5c5aa1af_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-07",
+      "thumb": "img/mercci22/9589.jpg"
     },
     "9590": {
       "id": "9590",
@@ -1970,5 +2091,5 @@
       "thumb": "img/mercci22/9593.jpg"
     }
   },
-  "updatedAt": "2026-12-04"
+  "updatedAt": "2026-12-07"
 }

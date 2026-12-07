@@ -1,0 +1,52 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.gif",
+    "mobile": "banners/01-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/6adfe618-3af7-489f-9e94-b11d7bd0c7d0.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/6adfe618-3af7-489f-9e94-b11d7bd0c7d0.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist?promotionid=1212SALE79",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.gif",
+    "mobile": "banners/02-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/e9885a66-8075-476a-951d-e75514bbeeb6.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/e9885a66-8075-476a-951d-e75514bbeeb6.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist?chooseid=2612030002",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.gif",
+    "mobile": "banners/03-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/0744e5a1-bc6b-49e5-8646-c639e38d7ca6.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/0744e5a1-bc6b-49e5-8646-c639e38d7ca6.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist?chooseid=2612030003",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.webp",
+    "mobile": "banners/04-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/fea518de-8eb4-472d-9dea-28cc3568cb85.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/a749017d-c977-48ee-bf85-ff5cc0bdff90.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/r-fav",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 5,
+    "pc": "banners/05-pc.gif",
+    "mobile": "banners/05-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026110500001",
+    "text": "",
+    "alt": ""
+  }
+]
