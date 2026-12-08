@@ -1,0 +1,62 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.jpg",
+    "mobile": "banners/01-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261209/indexbn-20261209-pc-01.jpg?v=20261209",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261209/indexbn-20261209-m-01.jpg?v=20261209",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pi:609926120301&actno=26120402&onsale=1",
+    "text": "",
+    "alt": "2件88折4件79折"
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.jpg",
+    "mobile": "banners/02-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261209/indexbn-20261209-pc-02.jpg?v=20261209",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261209/indexbn-20261209-m-02.jpg?v=20261209",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pi:609926120702&actno=26120403&onsale=1",
+    "text": "",
+    "alt": "買一送一"
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.jpg",
+    "mobile": "banners/03-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261209/indexbn-20261209-pc-03.jpg?v=20261209",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261209/indexbn-20261209-m-03.jpg?v=20261209",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pi:6599399701&actno=26120404&onsale=1",
+    "text": "",
+    "alt": "內搭2件$888"
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.jpg",
+    "mobile": "banners/04-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261202/indexbn-20261202-pc-03.jpg?v=20261202",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261202/indexbn-20261202-m-03.jpg?v=20261202",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2611270004&actno=26112701",
+    "text": "",
+    "alt": "新品上市"
+  },
+  {
+    "n": 5,
+    "pc": "banners/05-pc.jpg",
+    "mobile": "banners/05-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261202/indexbn-20261202-pc-04.jpg?v=20261202",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261202/indexbn-20261202-m-04.jpg?v=20261202",
+    "link": "https://www.polylulu.com.tw/ponyo",
+    "text": "",
+    "alt": "PONYO"
+  },
+  {
+    "n": 6,
+    "pc": "banners/06-pc.jpg",
+    "mobile": "banners/06-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261202/indexbn-20261202-pc-05.jpg?v=20261202",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261202/indexbn-20261202-m-05.jpg?v=20261202",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2611270004&actno=26112701",
+    "text": "",
+    "alt": "新品上市"
+  }
+]
