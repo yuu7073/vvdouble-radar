@@ -4467,7 +4467,18 @@
       "sold": null,
       "firstSeen": "2026-12-08",
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200279.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102096": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102096",
+      "name": "素面剪接設計氣球長褲 三色售 S/M/L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102096",
+      "price": 695,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/04102096/04102096-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-09",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04102096.jpg"
     }
   },
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }

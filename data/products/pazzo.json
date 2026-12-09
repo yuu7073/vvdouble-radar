@@ -1610,6 +1610,17 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/pazzo/25967.jpg"
     },
+    "25969": {
+      "id": "25969",
+      "name": "小碎花捲邊高領上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25969?c=58432",
+      "price": 399,
+      "origPrice": 590,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/a1f20827-fc98-4221-bdc2-0ba2ebc8f173_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-09",
+      "thumb": "img/pazzo/25969.jpg"
+    },
     "25975": {
       "id": "25975",
       "name": "一字領蕾絲拼接長袖上衣(附綁帶)",
@@ -1720,6 +1731,17 @@
       "firstSeen": "2026-12-05",
       "thumb": "img/pazzo/26012.jpg"
     },
+    "26016": {
+      "id": "26016",
+      "name": "一字領蕾絲拼接針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26016?c=58535",
+      "price": 1090,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/1deedb52-4c84-4e74-9830-8367b8cc58c1_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-09",
+      "thumb": "img/pazzo/26016.jpg"
+    },
     "26020": {
       "id": "26020",
       "name": "珍珠花朵荷葉針織外套",
@@ -1796,7 +1818,18 @@
       "sold": null,
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/26039.jpg"
+    },
+    "26054": {
+      "id": "26054",
+      "name": "拉鍊翻領條紋針織上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26054?c=58629",
+      "price": 1090,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/fe83f230-61aa-4797-bf13-6135ef93e2f6_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-09",
+      "thumb": "img/pazzo/26054.jpg"
     }
   },
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-09"
 }
