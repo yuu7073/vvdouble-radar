@@ -14,11 +14,12 @@
       "id": "8965775",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/8965775",
-      "price": 399,
+      "price": 277,
       "origPrice": null,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105310/ratioOneToOne/639322373042095800?v=1",
       "sold": null,
-      "firstSeen": "2026-12-07"
+      "firstSeen": "2026-12-07",
+      "priceChanged": "2026-12-10"
     },
     "8966114": {
       "id": "8966114",
@@ -7967,5 +7968,5 @@
       "firstSeen": "2026-12-07"
     }
   },
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-10"
 }
