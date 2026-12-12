@@ -4872,7 +4872,7 @@
         {
           "date": "2026-12-12",
           "changed": false,
-          "qM": 2,
+          "qM": 1,
           "fingerprint": "62c6308a5b929ed1",
           "newProducts": 0,
           "bannerCount": 6,
@@ -7090,7 +7090,7 @@
           "date": "2026-12-12",
           "changed": true,
           "qM": 0,
-          "fingerprint": "80c24aa66162c7ed",
+          "fingerprint": "94596f8af29f59ed",
           "newProducts": 0,
           "bannerCount": 8,
           "title": "OB嚴選｜高CP值人氣熱銷服飾，流行服飾品牌",
@@ -7101,9 +7101,8 @@
             "campaign": "雙12年終壓軸",
             "tags": [
               "限時",
-              "件數折扣",
               "滿額折扣",
-              "滿額贈"
+              "件數折扣"
             ]
           }
         }
@@ -8538,15 +8537,15 @@
           "date": "2026-12-12",
           "changed": true,
           "qM": 0,
-          "fingerprint": "99daa538a2f6f8a5",
+          "fingerprint": "c622cca9e68bf612",
           "newProducts": 1,
           "bannerCount": 7,
           "title": "QUEEN SHOP",
           "newPageUrl": "https://www.queenshop.com.tw/zh-TW/QueenShop/ProductList?item1=00",
-          "qPc": 0,
+          "qPc": 1,
           "dir": "queenshop/2026-12-12",
           "ai": {
-            "campaign": "冬季新品上市",
+            "campaign": "冬季新品折扣季",
             "tags": [
               "新品上市",
               "限時",
@@ -9654,5 +9653,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-11T16:44:05.849Z"
+  "updatedAt": "2026-12-12T15:58:50.692Z"
 }

@@ -2600,13 +2600,13 @@
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02011219&Page=1",
       "name": "蝴蝶結刺繡假兩件針織毛衣外套 三色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02011219&Page=1",
-      "price": 1080,
+      "price": 950,
       "origPrice": 1080,
       "img": "https://photo.queenshop.com.tw/02011219/02011219.jpg",
       "sold": "207",
       "firstSeen": "2026-11-18",
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_item1_11_item2_00_item3_QS_SaleID_02011219_Page_1.jpg",
-      "priceChanged": "2026-11-27"
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02071738&Page=1": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02071738&Page=1",
@@ -4076,12 +4076,13 @@
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013666",
       "name": "Flobii 配色花花刺繡針織毛衣 兩色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013666",
-      "price": 890,
+      "price": 783,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/01013666/01013666-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-06",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013666.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013666.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200290": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200290",
@@ -4461,12 +4462,13 @@
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200279",
       "name": "Flobii 花花印圖透膚網紗高領上衣 三色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200279",
-      "price": 490,
+      "price": 431,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/01200279/01200279-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-08",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200279.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200279.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102096": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102096",
@@ -4626,56 +4628,61 @@
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01111053",
       "name": "Flobii 花花刺繡印圖寬版衛衣 兩色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01111053",
-      "price": 790,
+      "price": 695,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/01111053/01111053-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-10",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01111053.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01111053.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200244": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200244",
       "name": "Flobii 花花刺繡羊羔毛寬版上衣 兩色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200244",
-      "price": 980,
+      "price": 862,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/01200244/01200244-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-10",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200244.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01200244.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04011923": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04011923",
       "name": "Flobii 花花後刺繡洗水牛仔褲 兩色售 XS-XL",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04011923",
-      "price": 890,
+      "price": 783,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/04011923/04011923-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-10",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04011923.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04011923.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102112": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102112",
       "name": "休閒碎花磨毛棉質長褲 兩色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102112",
-      "price": 690,
+      "price": 607,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/04102112/04102112-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-10",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04102112.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04102112.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013647": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013647",
       "name": "V領後排釦開衩針織背心 三色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013647",
-      "price": 590,
+      "price": 519,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/01013647/01013647-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-10",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013647.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013647.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021817": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021817",
@@ -4692,12 +4699,13 @@
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01025945",
       "name": "Flobii 花花線條刺繡寬版襯衫 兩色售",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01025945",
-      "price": 790,
+      "price": 695,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/01025945/01025945-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-10",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01025945.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01025945.jpg",
+      "priceChanged": "2026-12-12"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=04102096&Page=1": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=04102096&Page=1",
@@ -4709,6 +4717,17 @@
       "sold": "555",
       "firstSeen": "2026-12-12",
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_item1_11_item2_00_item3_QS_SaleID_04102096_Page_1.jpg"
+    },
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01071238": {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01071238",
+      "name": "JOGUMAN 撞色條紋毛衣 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01071238",
+      "price": 1026,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01071238/01071238-h.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-12",
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01071238.jpg"
     }
   },
   "updatedAt": "2026-12-12"
