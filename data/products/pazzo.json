@@ -1379,6 +1379,17 @@
       "firstSeen": "2026-11-09",
       "thumb": "img/pazzo/25930.jpg"
     },
+    "25931": {
+      "id": "25931",
+      "name": "假兩件撞色條紋上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25931?c=58342",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/d268a1af-2bb8-4f29-807b-f1937257a715_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/25931.jpg"
+    },
     "25932": {
       "id": "25932",
       "name": "翻領開襟捲邊針織上衣",
@@ -1632,6 +1643,17 @@
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/25975.jpg"
     },
+    "25976": {
+      "id": "25976",
+      "name": "弧形下擺高領打底上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25976?c=58442",
+      "price": 499,
+      "origPrice": 590,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/17b94618-8dce-4b1e-bc7d-e7fb1b897b96_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/25976.jpg"
+    },
     "25982": {
       "id": "25982",
       "name": "蕾絲拼接珍珠釦襯衫",
@@ -1687,6 +1709,17 @@
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/25991.jpg"
     },
+    "25992": {
+      "id": "25992",
+      "name": "挺感微廓型仿皮革夾克外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25992?c=58477",
+      "price": 1690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/f2bd78ae-7b71-4bc4-85e1-406d8956303f_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/25992.jpg"
+    },
     "25997": {
       "id": "25997",
       "name": "Monchhichi 小熊毛絨手提包",
@@ -1720,6 +1753,61 @@
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/26002.jpg"
     },
+    "26004": {
+      "id": "26004",
+      "name": "MIT雲朵內刷毛抽繩短裙",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26004?c=58506",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/b849134e-e766-48c0-9c7e-6bc41c0902dc_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26004.jpg"
+    },
+    "26005": {
+      "id": "26005",
+      "name": "MIT雲朵內刷毛修身微喇叭褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26005?c=58509",
+      "price": 990,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/6b105ceb-54a7-46f5-aaf8-7d3252db06ee_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26005.jpg"
+    },
+    "26006": {
+      "id": "26006",
+      "name": "MIT雲朵內刷毛V領短版上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26006?c=58512",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/f821c15a-34b6-4a36-8ada-5e02ddbcf4c1_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26006.jpg"
+    },
+    "26007": {
+      "id": "26007",
+      "name": "MIT雲朵內刷毛領片剪接設計外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26007?c=58515",
+      "price": 990,
+      "origPrice": 1290,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/c7c0f973-a82e-46e1-927a-9e300df37890_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26007.jpg"
+    },
+    "26009": {
+      "id": "26009",
+      "name": "MIT雲朵內刷毛連帽短版上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26009?c=58518",
+      "price": 790,
+      "origPrice": 990,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/ca3156e4-874f-4051-b54c-7e1955551dc4_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26009.jpg"
+    },
     "26012": {
       "id": "26012",
       "name": "Monchhichi 珊瑚絨條紋長褲",
@@ -1730,6 +1818,28 @@
       "sold": null,
       "firstSeen": "2026-12-05",
       "thumb": "img/pazzo/26012.jpg"
+    },
+    "26014": {
+      "id": "26014",
+      "name": "顆粒絨感內刷毛大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26014?c=58529",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/b8f01a16-d7e0-4584-a044-58ce854aa8f0_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26014.jpg"
+    },
+    "26015": {
+      "id": "26015",
+      "name": "親膚羊毛混紡高領針織外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26015?c=58532",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/176d7587-7fff-4d71-a6b1-0d7b41d50d54_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26015.jpg"
     },
     "26016": {
       "id": "26016",
@@ -1797,6 +1907,28 @@
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/26030.jpg"
     },
+    "26033": {
+      "id": "26033",
+      "name": "舒適粗坑條連帽針織外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26033?c=58578",
+      "price": 1290,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/ef1f65ce-baa8-4aa3-81c8-4955e51f626b_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26033.jpg"
+    },
+    "26035": {
+      "id": "26035",
+      "name": "羊羔毛寬袖鋪棉短版外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26035?c=58584",
+      "price": 1290,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/93342fa9-a1b9-445e-b624-77864041dbf6_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26035.jpg"
+    },
     "26037": {
       "id": "26037",
       "name": "Monchhichi 混紗針織雙拉鍊外套",
@@ -1819,6 +1951,28 @@
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/26039.jpg"
     },
+    "26043": {
+      "id": "26043",
+      "name": "Puma Tacklette 薄底休閒鞋",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26043?c=58598",
+      "price": 2380,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/ac7103cc-9c1f-40b7-8c9c-5d2fe600ed40_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26043.jpg"
+    },
+    "26045": {
+      "id": "26045",
+      "name": "捲邊排釦針織背心",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26045?c=58603",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/53b8170d-5a06-4712-a0df-e2d955eb2a4c_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-13",
+      "thumb": "img/pazzo/26045.jpg"
+    },
     "26054": {
       "id": "26054",
       "name": "拉鍊翻領條紋針織上衣",
@@ -1831,5 +1985,5 @@
       "thumb": "img/pazzo/26054.jpg"
     }
   },
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-13"
 }
