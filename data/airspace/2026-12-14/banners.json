@@ -1,0 +1,42 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.webp",
+    "mobile": "banners/01-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/31d1c267-716d-40f8-ab6c-cabbed71c672.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/31d1c267-716d-40f8-ab6c-cabbed71c672.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.webp",
+    "mobile": "banners/02-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/fea518de-8eb4-472d-9dea-28cc3568cb85.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/fea518de-8eb4-472d-9dea-28cc3568cb85.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/r-fav",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.webp",
+    "mobile": "banners/03-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/1c56fc36-9848-4897-8c89-c9833597f4ac.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/1c56fc36-9848-4897-8c89-c9833597f4ac.webp",
+    "link": "",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.gif",
+    "mobile": "banners/04-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026110500001",
+    "text": "",
+    "alt": ""
+  }
+]

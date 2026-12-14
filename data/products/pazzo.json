@@ -1896,6 +1896,17 @@
       "firstSeen": "2026-11-23",
       "thumb": "img/pazzo/26024.jpg"
     },
+    "26028": {
+      "id": "26028",
+      "name": "無腰結繭型彎刀寬褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26028?c=58566",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/3549ccd5-3524-48e6-81c4-76dfec4bf0c3_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-14",
+      "thumb": "img/pazzo/26028.jpg"
+    },
     "26030": {
       "id": "26030",
       "name": "蕾絲假兩件方領長袖BRA TOP",
@@ -1985,5 +1996,5 @@
       "thumb": "img/pazzo/26054.jpg"
     }
   },
-  "updatedAt": "2026-12-13"
+  "updatedAt": "2026-12-14"
 }

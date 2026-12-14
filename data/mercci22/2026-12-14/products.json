@@ -1,0 +1,202 @@
+{
+  "url": "https://www.mercci22.com/recent",
+  "count": 20,
+  "fresh": [
+    "9583",
+    "9524",
+    "9581",
+    "9559",
+    "9546",
+    "9557",
+    "9525",
+    "9545",
+    "9579",
+    "9553",
+    "9549",
+    "9555",
+    "9573",
+    "9396"
+  ],
+  "items": [
+    {
+      "id": "9072",
+      "name": "SHOP ALL",
+      "url": "https://www.mercci22.com/zh-tw/market/n/9072?c=17320",
+      "price": 1200,
+      "origPrice": null,
+      "img": "",
+      "sold": null
+    },
+    {
+      "id": "9583",
+      "name": "V領排釦開襟外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9583?c=18334",
+      "price": 1080,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/67be40b8-b7dc-4841-b2f4-1c187bbc4793_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9524",
+      "name": "小圓領貼身彈力上衣SALE",
+      "url": "https://www.mercci22.com/en-us/market/n/9524?c=18216",
+      "price": 399,
+      "origPrice": 580,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/025d90a0-4cfc-428e-ad92-4997ad05c4f8_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9581",
+      "name": "翻領排釦織紋針織外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9581?c=18330",
+      "price": 1080,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/cea5bd7f-9e8b-42ae-a8dc-5c882c6355bc_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9559",
+      "name": "V領領片針織上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9559?c=18288",
+      "price": 880,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/0001d11b-2be2-46b9-9ff3-b632ad97725c_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9546",
+      "name": "混紡羊毛針織短裙",
+      "url": "https://www.mercci22.com/en-us/market/n/9546?c=18262",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/029f0813-4159-4a0b-aab7-c76398357ecb_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9557",
+      "name": "針織抽繩寬褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9557?c=18283",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/49fd97be-cb33-4d06-b443-d3bf86d9074f_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9525",
+      "name": "毛毛翻領麂皮夾克",
+      "url": "https://www.mercci22.com/en-us/market/n/9525?c=18211",
+      "price": 1680,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/adf614e4-bac5-4372-b010-64011a7fe5a1_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9545",
+      "name": "混紡羊毛針織上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9545?c=18260",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/b86f669e-ba89-4808-92b4-1aa73f4b6cd1_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9579",
+      "name": "坑條針織排釦外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9579?c=18327",
+      "price": 880,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/e8bda6a7-906a-4643-8ed8-60c0352cd163_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9553",
+      "name": "斜紋喇叭褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9553?c=18275",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/291d4abf-2835-4126-97e8-593d6752dee9_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9549",
+      "name": "針織翻領排釦長洋裝",
+      "url": "https://www.mercci22.com/en-us/market/n/9549?c=18267",
+      "price": 1180,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/4442c428-4dc7-4835-9995-1cf051a18750_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9555",
+      "name": "針織披巾",
+      "url": "https://www.mercci22.com/en-us/market/n/9555?c=18279",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/13310cbb-c583-40d0-81ab-62aac9014962_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9573",
+      "name": "麂皮銀扣皮帶(韓國選品)",
+      "url": "https://www.mercci22.com/en-us/market/n/9573?c=18315",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/bd4f65a8-8f77-4094-9044-868fd9943dc1_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9396",
+      "name": "Bobby&Bella毛絨感抱枕",
+      "url": "https://www.mercci22.com/en-us/market/n/9396?c=17962",
+      "price": 880,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/adf808c4-0e24-475e-9766-c82b88415415_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9523",
+      "name": "V領坑條合身針織上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9523?c=18212",
+      "price": 780,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/eb2f14ee-393b-49e6-b1a1-329b78fe06e3_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9577",
+      "name": "中低腰修身喇叭褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9577?c=18321",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/a7843ebc-3810-42c8-ad9f-ea96869bb026_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9558",
+      "name": "大圓領合身車線上衣",
+      "url": "https://www.mercci22.com/en-us/market/n/9558?c=18285",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/b89d4f03-097f-4e3b-b0e7-0b54aec9f461_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9575",
+      "name": "中低腰顯瘦直筒寬褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9575?c=18318",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/9ea26b23-8b68-435c-97fe-c524ca3f93cc_w800_h1000.jpg",
+      "sold": null
+    },
+    {
+      "id": "9576",
+      "name": "時尚羊毛大披肩",
+      "url": "https://www.mercci22.com/en-us/market/n/9576?c=18320",
+      "price": 1480,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/05b31b6b-a7f2-4a2c-b69d-f75616d29e59_w800_h1000.jpg",
+      "sold": null
+    }
+  ]
+}
