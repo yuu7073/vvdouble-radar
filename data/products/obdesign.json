@@ -343,23 +343,25 @@
       "id": "9181226",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/9181226",
-      "price": 399,
+      "price": 750,
       "origPrice": 750,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105698/ratioOneToOne/639325003092594920?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/9181226.jpg"
+      "thumb": "img/obdesign/9181226.jpg",
+      "priceChanged": "2026-12-16"
     },
     "9216130": {
       "id": "9216130",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/9216130",
-      "price": 499,
+      "price": 880,
       "origPrice": 880,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105793/ratioOneToOne/639325852549495360?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/9216130.jpg"
+      "thumb": "img/obdesign/9216130.jpg",
+      "priceChanged": "2026-12-16"
     },
     "9249662": {
       "id": "9249662",
@@ -453,12 +455,13 @@
       "id": "10138674",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/10138674",
-      "price": 577,
+      "price": 699,
       "origPrice": 699,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/10138674.jpg"
+      "thumb": "img/obdesign/10138674.jpg",
+      "priceChanged": "2026-12-16"
     },
     "10160444": {
       "id": "10160444",
@@ -475,12 +478,13 @@
       "id": "10162935",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/10162935",
-      "price": 351,
+      "price": 399,
       "origPrice": 399,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105503/ratioOneToOne/639323356486526120?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/10162935.jpg"
+      "thumb": "img/obdesign/10162935.jpg",
+      "priceChanged": "2026-12-16"
     },
     "10162937": {
       "id": "10162937",
@@ -572,23 +576,25 @@
       "id": "10313455",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/10313455",
-      "price": 477,
+      "price": 599,
       "origPrice": 599,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/10313455.jpg"
+      "thumb": "img/obdesign/10313455.jpg",
+      "priceChanged": "2026-12-16"
     },
     "10313723": {
       "id": "10313723",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/10313723",
-      "price": 677,
+      "price": 799,
       "origPrice": 799,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/10313723.jpg"
+      "thumb": "img/obdesign/10313723.jpg",
+      "priceChanged": "2026-12-16"
     },
     "10356650": {
       "id": "10356650",
@@ -648,12 +654,13 @@
       "id": "10392830",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/10392830",
-      "price": 499,
+      "price": 880,
       "origPrice": 880,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105793/ratioOneToOne/639325852549495360?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/10392830.jpg"
+      "thumb": "img/obdesign/10392830.jpg",
+      "priceChanged": "2026-12-16"
     },
     "10410038": {
       "id": "10410038",
@@ -1355,12 +1362,13 @@
       "id": "11303281",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11303281",
-      "price": 471,
+      "price": 799,
       "origPrice": 799,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105182/ratioOneToOne/639319176777980410?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/11303281.jpg"
+      "thumb": "img/obdesign/11303281.jpg",
+      "priceChanged": "2026-12-16"
     },
     "11303284": {
       "id": "11303284",
@@ -1730,12 +1738,13 @@
       "id": "11381776",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11381776",
-      "price": 677,
+      "price": 799,
       "origPrice": 799,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/11381776.jpg"
+      "thumb": "img/obdesign/11381776.jpg",
+      "priceChanged": "2026-12-16"
     },
     "11381781": {
       "id": "11381781",
@@ -1819,23 +1828,25 @@
       "id": "11402876",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11402876",
-      "price": 577,
+      "price": 699,
       "origPrice": 699,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/11402876.jpg"
+      "thumb": "img/obdesign/11402876.jpg",
+      "priceChanged": "2026-12-16"
     },
     "11402877": {
       "id": "11402877",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11402877",
-      "price": 777,
+      "price": 899,
       "origPrice": 899,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/11402877.jpg"
+      "thumb": "img/obdesign/11402877.jpg",
+      "priceChanged": "2026-12-16"
     },
     "11402895": {
       "id": "11402895",
@@ -1874,12 +1885,13 @@
       "id": "11422117",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11422117",
-      "price": 477,
+      "price": 599,
       "origPrice": 599,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105697/ratioOneToOne/639325002427695820?v=1",
       "sold": null,
       "firstSeen": "2026-12-14",
-      "thumb": "img/obdesign/11422117.jpg"
+      "thumb": "img/obdesign/11422117.jpg",
+      "priceChanged": "2026-12-16"
     },
     "11422123": {
       "id": "11422123",
@@ -8474,5 +8486,5 @@
       "thumb": "img/obdesign/12384217.jpg"
     }
   },
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-16"
 }

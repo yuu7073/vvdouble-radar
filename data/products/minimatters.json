@@ -1037,6 +1037,17 @@
       "thumb": "img/minimatters/2611230012.jpg",
       "priceChanged": "2026-12-10"
     },
+    "2611230013": {
+      "id": "2611230013",
+      "name": "小花散落牛仔褲",
+      "url": "https://www.minimatters.com.tw/Product?SaleID=2611230013&ColorID=001",
+      "price": 1566,
+      "origPrice": 1780,
+      "img": "https://photo.minimatters.com.tw/Photo/03010088/03010088-001-01-1.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-16",
+      "thumb": "img/minimatters/2611230013.jpg"
+    },
     "2611230017": {
       "id": "2611230017",
       "name": "花花刺繡hoodie",
@@ -1050,5 +1061,5 @@
       "priceChanged": "2026-12-10"
     }
   },
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-16"
 }
