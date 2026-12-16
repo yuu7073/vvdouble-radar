@@ -33,6 +33,17 @@
       "firstSeen": "2026-11-23",
       "thumb": "img/mercci22/8152.jpg"
     },
+    "8533": {
+      "id": "8533",
+      "name": "微透露肩針織上衣(飽妮聯名款)SALE",
+      "url": "https://www.mercci22.com/en-us/market/n/8533?c=16368",
+      "price": 400,
+      "origPrice": 680,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/1e5f89b5-8d3a-4337-9003-b0c6bdc95497_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-16",
+      "thumb": "img/mercci22/8533.jpg"
+    },
     "8594": {
       "id": "8594",
       "name": "斜紋彈力capri七分長褲",
@@ -43,6 +54,39 @@
       "sold": null,
       "firstSeen": "2026-09-28",
       "thumb": "img/mercci22/8594.jpg"
+    },
+    "8722": {
+      "id": "8722",
+      "name": "MIT高領發熱衣SALE",
+      "url": "https://www.mercci22.com/en-us/market/n/8722?c=16743",
+      "price": 400,
+      "origPrice": 499,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/c771ae79-af4a-45f8-b9e6-639caa0196e9_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-16",
+      "thumb": "img/mercci22/8722.jpg"
+    },
+    "8728": {
+      "id": "8728",
+      "name": "磨毛側抓皺長裙SALE",
+      "url": "https://www.mercci22.com/en-us/market/n/8728?c=16755",
+      "price": 400,
+      "origPrice": 780,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/a5c40cfd-f1ec-474e-9616-7121dd7083e4_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-16",
+      "thumb": "img/mercci22/8728.jpg"
+    },
+    "8734": {
+      "id": "8734",
+      "name": "舒適磨毛可露肩上衣SALE",
+      "url": "https://www.mercci22.com/en-us/market/n/8734?c=16768",
+      "price": 400,
+      "origPrice": 680,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/ea71ff8b-eb58-4e74-9406-78a5a7ee9696_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-16",
+      "thumb": "img/mercci22/8734.jpg"
     },
     "8766": {
       "id": "8766",
@@ -2245,5 +2289,5 @@
       "thumb": "img/mercci22/9593.jpg"
     }
   },
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-16"
 }

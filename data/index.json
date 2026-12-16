@@ -2116,14 +2116,15 @@
         },
         {
           "date": "2026-12-16",
-          "changed": false,
+          "changed": true,
           "qM": 0,
-          "fingerprint": "c08872598cb03076",
+          "fingerprint": "d3b93c26e285a664",
           "newProducts": 0,
           "bannerCount": 6,
           "title": "MEIER.Q 打造簡約永恆感",
           "newPageUrl": "https://www.meierq.com/zh-tw/tag/newin",
-          "qPc": 0
+          "qPc": 0,
+          "dir": "meierq/2026-12-16"
         }
       ]
     },
@@ -3252,14 +3253,15 @@
         },
         {
           "date": "2026-12-16",
-          "changed": false,
+          "changed": true,
           "qM": 0,
-          "fingerprint": "0a30f1d778727946",
-          "newProducts": 0,
+          "fingerprint": "076793e0f50fbe5d",
+          "newProducts": 4,
           "bannerCount": 3,
           "title": "Mercci22 打造多元質感穿搭",
           "newPageUrl": "https://www.mercci22.com/recent",
-          "qPc": 0
+          "qPc": 0,
+          "dir": "mercci22/2026-12-16"
         }
       ]
     },
@@ -5080,14 +5082,15 @@
         },
         {
           "date": "2026-12-16",
-          "changed": false,
+          "changed": true,
           "qM": 0,
-          "fingerprint": "62c6308a5b929ed1",
-          "newProducts": 0,
-          "bannerCount": 6,
+          "fingerprint": "8800cf90ec651dae",
+          "newProducts": 30,
+          "bannerCount": 5,
           "title": "Poly Lulu丨BEAUTY HAS NO SIZE 中大尺碼女裝",
-          "newPageUrl": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2612040001&actno=26120401",
-          "qPc": 0
+          "newPageUrl": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2612110001&actno=26121401",
+          "qPc": 0,
+          "dir": "polylulu/2026-12-16"
         }
       ]
     },
@@ -10024,5 +10027,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-15T20:41:43.801Z"
+  "updatedAt": "2026-12-16T12:53:03.413Z"
 }
