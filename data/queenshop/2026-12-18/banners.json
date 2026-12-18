@@ -1,0 +1,52 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.jpg",
+    "mobile": "banners/01-m.jpg",
+    "pcUrl": "https://photo.queenshop.com.tw/qs/333/261209saleKV.jpg",
+    "mobileUrl": "https://photo.queenshop.com.tw/qs/333/m261209saleKV.jpg",
+    "link": "https://www.queenshop.com.tw/zh-TW/QueenShop/ProductList?item1=35&item2=02",
+    "text": "",
+    "alt": "kv"
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.jpg",
+    "mobile": "banners/02-m.jpg",
+    "pcUrl": "https://photo.queenshop.com.tw/qs/333/26CHRISTMAS-KV.jpg",
+    "mobileUrl": "https://photo.queenshop.com.tw/qs/333/m26CHRISTMAS-KV.jpg",
+    "link": "https://www.queenshop.com.tw/zh-TW/News?ID=ad5bf442-b7f0-4f32-b79c-cf282312f693&IDType=3",
+    "text": "",
+    "alt": "kv"
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.jpg",
+    "mobile": "banners/03-m.jpg",
+    "pcUrl": "https://photo.queenshop.com.tw/qs/333/KV_2026530.jpg",
+    "mobileUrl": "https://photo.queenshop.com.tw/qs/333/mKV_2026530.jpg",
+    "link": "https://www.queenshop.com.tw/zh-TW/News?ID=c5497c24-7b8d-49d5-b0b4-4cb78c9c0244&IDType=3",
+    "text": "",
+    "alt": "kv"
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.jpg",
+    "mobile": "banners/04-m.jpg",
+    "pcUrl": "https://photo.queenshop.com.tw/qs/333/261218WINTV-KV.jpg",
+    "mobileUrl": "https://photo.queenshop.com.tw/qs/333/m261218WINTV-KV.jpg",
+    "link": "https://www.queenshop.com.tw/zh-TW/QueenShop/ProductList?item1=",
+    "text": "",
+    "alt": "kv"
+  },
+  {
+    "n": 5,
+    "pc": "banners/05-pc.jpg",
+    "mobile": "banners/05-m.jpg",
+    "pcUrl": "https://photo.queenshop.com.tw/qs/333/26QSW07KV.jpg",
+    "mobileUrl": "https://photo.queenshop.com.tw/qs/333/m26QSW07KV.jpg",
+    "link": "https://www.queenshop.com.tw/zh-TW/QueenShop/ProductList?item1=00&item2=qs&item3=01",
+    "text": "",
+    "alt": "kv"
+  }
+]
