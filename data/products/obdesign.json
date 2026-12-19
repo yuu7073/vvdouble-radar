@@ -8584,6 +8584,17 @@
       "firstSeen": "2026-12-17",
       "thumb": "img/obdesign/12394287.jpg"
     },
+    "12394290": {
+      "id": "12394290",
+      "name": "NÚDA羊毛麻花翻領針織上衣",
+      "url": "https://www.obdesign.com.tw/SalePage/Index/12394290",
+      "price": 2380,
+      "origPrice": null,
+      "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/12394290/0/639331779078230000?v=1",
+      "sold": null,
+      "firstSeen": "2026-12-19",
+      "thumb": "img/obdesign/12394290.jpg"
+    },
     "12394291": {
       "id": "12394291",
       "name": "造型圍巾領針織長袖上衣長裙套裝",
@@ -8651,5 +8662,5 @@
       "thumb": "img/obdesign/12394296.jpg"
     }
   },
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-19"
 }
