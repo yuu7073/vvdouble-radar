@@ -1224,7 +1224,51 @@
       "sold": null,
       "firstSeen": "2026-12-20",
       "thumb": "img/minimatters/2612160015.jpg"
+    },
+    "2612160018": {
+      "id": "2612160018",
+      "name": "拉拉熊印花摺疊購物袋",
+      "url": "https://www.minimatters.com.tw/Product?SaleID=2612160018&ColorID=002",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://photo.minimatters.com.tw/Photo/07030049/07030049-002-01-1.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/minimatters/2612160018.jpg"
+    },
+    "2612160019": {
+      "id": "2612160019",
+      "name": "毛絨絨拉拉熊娃包",
+      "url": "https://www.minimatters.com.tw/Product?SaleID=2612160019&ColorID=049",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://photo.minimatters.com.tw/Photo/07020035/07020035-049-01-1.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/minimatters/2612160019.jpg"
+    },
+    "2612160022": {
+      "id": "2612160022",
+      "name": "小白熊睡袋證件夾",
+      "url": "https://www.minimatters.com.tw/Product?SaleID=2612160022&ColorID=FFF",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://photo.minimatters.com.tw/Photo/07050019/07050019-FFF-01-1.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/minimatters/2612160022.jpg"
+    },
+    "2612160023": {
+      "id": "2612160023",
+      "name": "小白熊收納娃娃吊飾",
+      "url": "https://www.minimatters.com.tw/Product?SaleID=2612160023&ColorID=FFF",
+      "price": 680,
+      "origPrice": null,
+      "img": "https://photo.minimatters.com.tw/Photo/07140015/07140015-FFF-01-1.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/minimatters/2612160023.jpg"
     }
   },
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-22"
 }

@@ -1,0 +1,62 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.webp",
+    "mobile": "banners/01-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/7f6a1972-bef7-4e77-ac77-a350e46a7c8a.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/7f6a1972-bef7-4e77-ac77-a350e46a7c8a.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026121700001",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.webp",
+    "mobile": "banners/02-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/157d3811-a64a-4bce-8ddb-9e02133af6e5.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/157d3811-a64a-4bce-8ddb-9e02133af6e5.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space/collab/coedit/monchhichi",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.webp",
+    "mobile": "banners/03-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/c21521bc-6a70-46e3-b8a0-0f6394b75f91.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/c21521bc-6a70-46e3-b8a0-0f6394b75f91.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.webp",
+    "mobile": "banners/04-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/068bd766-b4b3-4026-b42e-bc4a4add46eb.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/735a5286-280a-402e-9224-ad0ab9e7c436.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026121700001",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 5,
+    "pc": "banners/05-pc.webp",
+    "mobile": "banners/05-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/0447a595-1c18-4b5a-b656-ba888fc8740a.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/064d9f18-1d65-46f8-adef-50e8ab052cfc.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space/acc",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 6,
+    "pc": "banners/06-pc.gif",
+    "mobile": "banners/06-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/71d7159b-11a1-47e6-b87e-65c8c1a741bb.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026110500001",
+    "text": "",
+    "alt": ""
+  }
+]

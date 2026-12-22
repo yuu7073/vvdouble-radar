@@ -27,13 +27,13 @@
       "id": "15205",
       "name": "品牌LOGO晴雨兩用折疊(不單售)",
       "url": "https://www.pazzo.com.tw/en-us/market/n/15205?c=33997",
-      "price": 490,
+      "price": 590,
       "origPrice": null,
       "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/5a3a3408-24a9-4b80-aa52-620a50dd3d6c_w886_h1128.jpg",
       "sold": null,
       "firstSeen": "2026-10-05",
       "thumb": "img/pazzo/15205.jpg",
-      "priceChanged": "2026-10-27"
+      "priceChanged": "2026-12-22"
     },
     "19695": {
       "id": "19695",
@@ -1203,6 +1203,17 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/pazzo/25910.jpg"
     },
+    "25912": {
+      "id": "25912",
+      "name": "PINGU&ROBBY珊瑚絨保暖襪",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25912?c=58290",
+      "price": 299,
+      "origPrice": 490,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/75608b0c-5353-43a8-b551-8a53a9706c7e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25912.jpg"
+    },
     "25913": {
       "id": "25913",
       "name": "Monchhichi 三隻小熊鯊魚夾",
@@ -1401,6 +1412,17 @@
       "firstSeen": "2026-11-23",
       "thumb": "img/pazzo/25932.jpg"
     },
+    "25935": {
+      "id": "25935",
+      "name": "PINGU暖烘烘手套連帽圍巾",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25935?c=58355",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/a1e6e71a-2f12-4d94-b1a7-5263795109ed_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25935.jpg"
+    },
     "25936": {
       "id": "25936",
       "name": "MIT舒適雲朵寬腰結抽繩長裙(厚磅)",
@@ -1456,6 +1478,17 @@
       "firstSeen": "2026-11-02",
       "thumb": "img/pazzo/25940.jpg"
     },
+    "25941": {
+      "id": "25941",
+      "name": "PINGU跳舞滿版印花襯衫",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25941?c=58370",
+      "price": 1090,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/67775fd0-2e42-4777-84a8-7cf604e44030_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25941.jpg"
+    },
     "25942": {
       "id": "25942",
       "name": "喀什米爾薄暖高領長袖上衣",
@@ -1466,6 +1499,17 @@
       "sold": null,
       "firstSeen": "2026-11-23",
       "thumb": "img/pazzo/25942.jpg"
+    },
+    "25943": {
+      "id": "25943",
+      "name": "PINGU跳舞滿版印花長褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25943?c=58377",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/e39c1c97-f476-41db-8b7e-73ff3d04580a_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25943.jpg"
     },
     "25945": {
       "id": "25945",
@@ -1599,6 +1643,17 @@
       "firstSeen": "2026-11-09",
       "thumb": "img/pazzo/25963.jpg"
     },
+    "25964": {
+      "id": "25964",
+      "name": "PINGU刺繡愛心小花釦外套",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25964?c=58418",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/31a95da7-886e-4435-bbbb-454c50fa8c1e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25964.jpg"
+    },
     "25965": {
       "id": "25965",
       "name": "斜領口親膚袖開釦上衣",
@@ -1632,6 +1687,17 @@
       "firstSeen": "2026-12-09",
       "thumb": "img/pazzo/25969.jpg"
     },
+    "25974": {
+      "id": "25974",
+      "name": "MIT PINGU小魚刺繡抽繩棉褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25974?c=58436",
+      "price": 1090,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/32e0b1e5-98f7-42e9-85cc-113f03d2859b_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25974.jpg"
+    },
     "25975": {
       "id": "25975",
       "name": "一字領蕾絲拼接長袖上衣(附綁帶)",
@@ -1654,6 +1720,28 @@
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/25976.jpg"
     },
+    "25978": {
+      "id": "25978",
+      "name": "MIT PINGU好朋友印花大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25978?c=58446",
+      "price": 790,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/2cc1ebcf-4b79-4008-9282-7b80a17d464e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25978.jpg"
+    },
+    "25980": {
+      "id": "25980",
+      "name": "MIT PINGU毛巾繡標語刺繡大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25980?c=58449",
+      "price": 790,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/a27864c0-4d56-41e5-9fea-9ccf73b674f3_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25980.jpg"
+    },
     "25982": {
       "id": "25982",
       "name": "蕾絲拼接珍珠釦襯衫",
@@ -1664,6 +1752,17 @@
       "sold": null,
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/25982.jpg"
+    },
+    "25984": {
+      "id": "25984",
+      "name": "MIT PINGU企鵝家族經典印花大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25984?c=58458",
+      "price": 790,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/955f75db-cf57-4289-9a0e-4988e30f962c_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25984.jpg"
     },
     "25985": {
       "id": "25985",
@@ -1686,6 +1785,28 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/pazzo/25987.jpg"
+    },
+    "25988": {
+      "id": "25988",
+      "name": "MIT PINGU摸摸頭印花大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25988?c=58466",
+      "price": 790,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/11dce8c5-c4ff-4734-8637-8e59eb41450c_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25988.jpg"
+    },
+    "25989": {
+      "id": "25989",
+      "name": "MIT PINGU滑冰印花大學TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25989?c=58467",
+      "price": 790,
+      "origPrice": 1090,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/fcc374bd-b249-4cfd-a042-c9253ee07480_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25989.jpg"
     },
     "25990": {
       "id": "25990",
@@ -1720,6 +1841,28 @@
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/25992.jpg"
     },
+    "25995": {
+      "id": "25995",
+      "name": "PINGU毛絨澎澎手拿鏡",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25995?c=58484",
+      "price": 490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/09b46594-9400-470b-b7ff-c00e6fa5b249_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25995.jpg"
+    },
+    "25996": {
+      "id": "25996",
+      "name": "PINGU大頭造型髮夾(三入組)",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/25996?c=58485",
+      "price": 299,
+      "origPrice": 490,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/c10d09cb-18d1-4aca-ba63-12256542158f.gif",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/25996.gif"
+    },
     "25997": {
       "id": "25997",
       "name": "Monchhichi 小熊毛絨手提包",
@@ -1741,6 +1884,17 @@
       "sold": null,
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/25999.jpg"
+    },
+    "26001": {
+      "id": "26001",
+      "name": "PINGU雪屋立體小魚拉鍊帽TEE",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26001?c=58497",
+      "price": 1090,
+      "origPrice": 1290,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/fa7ad387-1d9f-4e79-a55a-8134f09534ed_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26001.jpg"
     },
     "26002": {
       "id": "26002",
@@ -1797,6 +1951,17 @@
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/26007.jpg"
     },
+    "26008": {
+      "id": "26008",
+      "name": "PINGU&PINGA角色毛巾繡針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26008?c=58517",
+      "price": 1490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/883231f7-7f2f-40fa-9339-b93057f844fd_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26008.jpg"
+    },
     "26009": {
       "id": "26009",
       "name": "MIT雲朵內刷毛連帽短版上衣",
@@ -1808,6 +1973,28 @@
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/26009.jpg"
     },
+    "26010": {
+      "id": "26010",
+      "name": "PINGU開門偷看毛巾繡針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26010?c=58522",
+      "price": 1490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/5f532589-71c6-4df0-b9a1-d4796942c73e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26010.jpg"
+    },
+    "26011": {
+      "id": "26011",
+      "name": "PINGU游泳圈針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26011?c=58523",
+      "price": 1490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/01d62075-908f-4ff0-b937-64781f8dfb14_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26011.jpg"
+    },
     "26012": {
       "id": "26012",
       "name": "Monchhichi 珊瑚絨條紋長褲",
@@ -1818,6 +2005,17 @@
       "sold": null,
       "firstSeen": "2026-12-05",
       "thumb": "img/pazzo/26012.jpg"
+    },
+    "26013": {
+      "id": "26013",
+      "name": "PINGU雪屋串珠刺繡連帽毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26013?c=58527",
+      "price": 1990,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/9955759d-c071-4816-9ffa-ab5962861b17_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26013.jpg"
     },
     "26014": {
       "id": "26014",
@@ -1851,6 +2049,17 @@
       "sold": null,
       "firstSeen": "2026-12-09",
       "thumb": "img/pazzo/26016.jpg"
+    },
+    "26019": {
+      "id": "26019",
+      "name": "PINGU ROBBY抓魚針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26019?c=58543",
+      "price": 1490,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/b2693cb2-0cd8-407b-9e1d-8c37aed2136f_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26019.jpg"
     },
     "26020": {
       "id": "26020",
@@ -1994,7 +2203,18 @@
       "sold": null,
       "firstSeen": "2026-12-09",
       "thumb": "img/pazzo/26054.jpg"
+    },
+    "26055": {
+      "id": "26055",
+      "name": "PINGU雪白冰屋造型娃娃吊飾",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26055?c=58632",
+      "price": 590,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/f8dd9f6a-00cb-4476-8b63-1760d08698b0_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/pazzo/26055.jpg"
     }
   },
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-22"
 }

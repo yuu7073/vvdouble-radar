@@ -1881,6 +1881,17 @@
       "firstSeen": "2026-11-16",
       "thumb": "img/mercci22/9533.jpg"
     },
+    "9534": {
+      "id": "9534",
+      "name": "大圓領修身基本TeeSALE",
+      "url": "https://www.mercci22.com/en-us/market/n/9534?c=18237",
+      "price": 399,
+      "origPrice": 580,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/f81b6ee6-e1d0-497b-bad1-58895c611073_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9534.jpg"
+    },
     "9535": {
       "id": "9535",
       "name": "高領細羅紋針織",
@@ -2068,6 +2079,17 @@
       "firstSeen": "2026-12-14",
       "thumb": "img/mercci22/9555.jpg"
     },
+    "9556": {
+      "id": "9556",
+      "name": "圓領落肩毛毛針織長版",
+      "url": "https://www.mercci22.com/en-us/market/n/9556?c=18281",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/52c6fa4c-1a51-4fcc-9855-2fe0172695d7_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9556.jpg"
+    },
     "9557": {
       "id": "9557",
       "name": "針織抽繩寬褲",
@@ -2144,6 +2166,17 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/mercci22/9566.jpg"
+    },
+    "9568": {
+      "id": "9568",
+      "name": "Bobby&Bella毛絨感毯子",
+      "url": "https://www.mercci22.com/en-us/market/n/9568?c=18305",
+      "price": 780,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/574bde91-0204-4bff-b2ea-0083edacb7df_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9568.jpg"
     },
     "9572": {
       "id": "9572",
@@ -2244,6 +2277,17 @@
       "firstSeen": "2026-12-14",
       "thumb": "img/mercci22/9583.jpg"
     },
+    "9584": {
+      "id": "9584",
+      "name": "V領毛毛壓釦外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9584?c=18332",
+      "price": 1480,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/36fd1a27-972d-4690-b715-269092d4283a_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9584.jpg"
+    },
     "9585": {
       "id": "9585",
       "name": "Bobby&Bella冬季限定毛衣(抱抱)(童)",
@@ -2254,6 +2298,17 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/mercci22/9585.jpg"
+    },
+    "9586": {
+      "id": "9586",
+      "name": "小羔毛絨短版外套",
+      "url": "https://www.mercci22.com/en-us/market/n/9586?c=18338",
+      "price": 1280,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/c208ae1f-eeaf-4aa5-b6b4-c8789349eadb_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9586.jpg"
     },
     "9589": {
       "id": "9589",
@@ -2287,7 +2342,29 @@
       "sold": null,
       "firstSeen": "2026-12-02",
       "thumb": "img/mercci22/9593.jpg"
+    },
+    "9594": {
+      "id": "9594",
+      "name": "修身A字皮裙",
+      "url": "https://www.mercci22.com/en-us/market/n/9594?c=18356",
+      "price": 880,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/2f592bfc-a9b9-4472-b015-af48801009fd_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9594.jpg"
+    },
+    "9595": {
+      "id": "9595",
+      "name": "修身皮革直筒長褲",
+      "url": "https://www.mercci22.com/en-us/market/n/9595?c=18357",
+      "price": 1180,
+      "origPrice": null,
+      "img": "https://pics.mercci22.tw/mercci22/ProductCovers/736d0e31-25b6-4b2a-84db-b37d3ccc706b_w800_h1000.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-22",
+      "thumb": "img/mercci22/9595.jpg"
     }
   },
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-22"
 }
