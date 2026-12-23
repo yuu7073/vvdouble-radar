@@ -1,0 +1,52 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.jpg",
+    "mobile": "banners/01-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-pc-01.jpg?v=20261223",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-m-01.jpg?v=20261223",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pi:6599400501&actno=26121703&onsale=1",
+    "text": "",
+    "alt": "兩件55折"
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.jpg",
+    "mobile": "banners/02-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-pc-02.jpg?v=20261223",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-m-02.jpg?v=20261223",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pi:609926122201&actno=26121702&onsale=1",
+    "text": "",
+    "alt": "全館2件88折 4件79折"
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.jpg",
+    "mobile": "banners/03-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-pc-03.jpg?v=20261223",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-m-03.jpg?v=20261223",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2612170002&actno=26121701",
+    "text": "",
+    "alt": "新品上市"
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.jpg",
+    "mobile": "banners/04-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-pc-04.jpg?v=20261223",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-m-04.jpg?v=20261223",
+    "link": "https://www.polylulu.com.tw/miss",
+    "text": "",
+    "alt": "MISS"
+  },
+  {
+    "n": 5,
+    "pc": "banners/05-pc.jpg",
+    "mobile": "banners/05-m.jpg",
+    "pcUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-pc-05.jpg?v=20261223",
+    "mobileUrl": "https://photo.polylulu.com.tw/photo/act/20261223/indexbn-20261223-m-05.jpg?v=20261223",
+    "link": "https://www.polylulu.com.tw/productlist?KeyWord=pim:2612170002&actno=26121701",
+    "text": "",
+    "alt": "新品上市"
+  }
+]
