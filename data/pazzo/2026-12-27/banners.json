@@ -1,0 +1,22 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.gif",
+    "mobile": "banners/01-m.jpg",
+    "pcUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/a64dc3f3-eb71-4eaf-8ff0-cc7e35c0b727.gif",
+    "mobileUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/354e1d68-0ca3-4cf1-82ab-c2779138742c.jpg",
+    "link": "https://www.pazzo.com.tw/campaign/2612242Q55R",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.gif",
+    "mobile": "banners/02-m.gif",
+    "pcUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/36ba3a62-eb87-4c72-9f85-3b3ad9723588.gif",
+    "mobileUrl": "https://pics.pzcdn.tw/pazzo/IndexWidget/657a8b2f-ec05-4bfe-8140-3ceaa71f78d0.gif",
+    "link": "https://www.pazzo.com.tw/zh-tw/tag/261224xmas99up",
+    "text": "",
+    "alt": ""
+  }
+]
