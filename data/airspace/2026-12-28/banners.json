@@ -1,0 +1,42 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.webp",
+    "mobile": "banners/01-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/e32f526b-6fe8-4dcd-8c50-3873e734df20.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/e32f526b-6fe8-4dcd-8c50-3873e734df20.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space/collab/coedit/monchhichi",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.webp",
+    "mobile": "banners/02-m.webp",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/7f6a1972-bef7-4e77-ac77-a350e46a7c8a.webp",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/7f6a1972-bef7-4e77-ac77-a350e46a7c8a.webp",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026121700001",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 3,
+    "pc": "banners/03-pc.gif",
+    "mobile": "banners/03-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/92d7920e-686f-441b-a36c-aecc2dd3d659.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/92d7920e-686f-441b-a36c-aecc2dd3d659.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/productlist?promotionid=261224_75",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 4,
+    "pc": "banners/04-pc.gif",
+    "mobile": "banners/04-m.gif",
+    "pcUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "mobileUrl": "https://images.airspaceonline.com/photo/H/2d8a8405-0b16-4169-81a9-09151382c95e.gif",
+    "link": "https://www.airspaceonline.com/tw/zh-hant/static?key=2026110500001",
+    "text": "",
+    "alt": ""
+  }
+]

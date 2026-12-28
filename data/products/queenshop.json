@@ -5740,12 +5740,13 @@
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102101",
       "name": "棉花糖 反摺格紋拼接繭型長褲 兩色售 S-2XL",
       "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102101",
-      "price": 862,
+      "price": 980,
       "origPrice": null,
       "img": "https://photo.queenshop.com.tw/04102101/04102101-h.jpg",
       "sold": null,
       "firstSeen": "2026-12-27",
-      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04102101.jpg"
+      "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_04102101.jpg",
+      "priceChanged": "2026-12-28"
     },
     "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013613": {
       "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013613",
@@ -5759,5 +5760,5 @@
       "thumb": "img/queenshop/https___www_queenshop_com_tw_zh-TW_QueenShop_Product_SaleID_01013613.jpg"
     }
   },
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-28"
 }

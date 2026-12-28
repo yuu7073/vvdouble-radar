@@ -39,13 +39,13 @@
       "id": "19695",
       "name": "品牌LOGO加厚款洗衣袋(不單售)",
       "url": "https://www.pazzo.com.tw/en-us/market/n/19695?c=44161",
-      "price": 590,
+      "price": 890,
       "origPrice": null,
       "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/512515a7-0845-42bb-b34e-0db2913cadbe_w886_h1128.jpg",
       "sold": null,
       "firstSeen": "2026-09-29",
       "thumb": "img/pazzo/19695.jpg",
-      "priceChanged": "2026-10-12"
+      "priceChanged": "2026-12-28"
     },
     "21990": {
       "id": "21990",
@@ -2127,6 +2127,17 @@
       "firstSeen": "2026-12-07",
       "thumb": "img/pazzo/26030.jpg"
     },
+    "26031": {
+      "id": "26031",
+      "name": "圓領蕾絲長袖上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26031?c=58574",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/4b0d67f6-5a95-406b-beed-643815fe07a2_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26031.jpg"
+    },
     "26033": {
       "id": "26033",
       "name": "舒適粗坑條連帽針織外套",
@@ -2137,6 +2148,17 @@
       "sold": null,
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/26033.jpg"
+    },
+    "26034": {
+      "id": "26034",
+      "name": "毛絨圓領霧感背心",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26034?c=58581",
+      "price": 1190,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/ad8d1859-dcca-4217-89b5-0474b5f265f4_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26034.jpg"
     },
     "26035": {
       "id": "26035",
@@ -2160,6 +2182,17 @@
       "firstSeen": "2026-12-02",
       "thumb": "img/pazzo/26037.jpg"
     },
+    "26038": {
+      "id": "26038",
+      "name": "空氣感側打褶霧光澤長褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26038?c=58590",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/6eb406f0-da75-4f5c-b458-4f2db11215b4_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26038.jpg"
+    },
     "26039": {
       "id": "26039",
       "name": "霧光V領蕾絲細肩帶洋裝",
@@ -2182,6 +2215,17 @@
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/26043.jpg"
     },
+    "26044": {
+      "id": "26044",
+      "name": "SUBU經典系列保暖拖鞋",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26044?c=58600",
+      "price": 1680,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/d77f4035-ae6c-4d1a-a687-48908207e863_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26044.jpg"
+    },
     "26045": {
       "id": "26045",
       "name": "捲邊排釦針織背心",
@@ -2192,6 +2236,28 @@
       "sold": null,
       "firstSeen": "2026-12-13",
       "thumb": "img/pazzo/26045.jpg"
+    },
+    "26046": {
+      "id": "26046",
+      "name": "仿貂毛高領排釦針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26046?c=58602",
+      "price": 990,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/b832b4d2-8776-470d-8317-57559d601e3c_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26046.jpg"
+    },
+    "26053": {
+      "id": "26053",
+      "name": "薄針織堆堆毛帽",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26053?c=58626",
+      "price": 499,
+      "origPrice": 590,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/315b01e6-a25a-4d8a-94d6-bb1dce40d3cf_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26053.jpg"
     },
     "26054": {
       "id": "26054",
@@ -2214,7 +2280,73 @@
       "sold": null,
       "firstSeen": "2026-12-22",
       "thumb": "img/pazzo/26055.jpg"
+    },
+    "26059": {
+      "id": "26059",
+      "name": "MIT 暖絨磨毛圓領長袖上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26059?c=58638",
+      "price": 499,
+      "origPrice": 690,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/5a51bd3e-5a5e-4dc4-aa18-88958ec89e1d_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26059.jpg"
+    },
+    "26061": {
+      "id": "26061",
+      "name": "粗針開襟翻領針織毛衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26061?c=58647",
+      "price": 990,
+      "origPrice": 1190,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/739d584c-81f2-450a-b81d-eac43144f47f_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26061.jpg"
+    },
+    "26074": {
+      "id": "26074",
+      "name": "MIT 暖絨磨毛方領長袖BRA TOP",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26074?c=58687",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/b1c11dd3-b073-4e77-bf53-d9e1dc05be8f_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26074.jpg"
+    },
+    "26078": {
+      "id": "26078",
+      "name": "MIT暖絨磨毛細肩帶BRA TOP",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26078?c=58699",
+      "price": 499,
+      "origPrice": 690,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/1b9618ca-9a8d-4c0a-a9cc-6aed30ed751e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26078.jpg"
+    },
+    "26105": {
+      "id": "26105",
+      "name": "MIT 暖絨磨毛包覆內搭褲",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26105?c=58774",
+      "price": 590,
+      "origPrice": null,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/d094ea90-a925-41dc-8b78-93575a7a4b68_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26105.jpg"
+    },
+    "26108": {
+      "id": "26108",
+      "name": "MIT 暖絨磨毛小立領長袖上衣",
+      "url": "https://www.pazzo.com.tw/en-us/market/n/26108?c=58782",
+      "price": 499,
+      "origPrice": 690,
+      "img": "https://pics.pzcdn.tw/pazzo/ProductCovers/bd659f5e-722b-4695-87cd-3a5907f5616e_w886_h1128.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-28",
+      "thumb": "img/pazzo/26108.jpg"
     }
   },
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-28"
 }

@@ -1,0 +1,22 @@
+[
+  {
+    "n": 1,
+    "pc": "banners/01-pc.jpg",
+    "mobile": "banners/01-m.jpg",
+    "pcUrl": "https://pics.meierq.com/meierq/System/90cc03cb-713f-4526-b358-7620cf49b661.jpg",
+    "mobileUrl": "https://pics.meierq.com/meierq/System/94fb082e-9153-4632-b53e-898e29f76c76.jpg",
+    "link": "https://www.meierq.com/zh-tw/recent",
+    "text": "",
+    "alt": ""
+  },
+  {
+    "n": 2,
+    "pc": "banners/02-pc.jpg",
+    "mobile": "banners/02-m.jpg",
+    "pcUrl": "https://pics.meierq.com/meierq/System/226ff793-05a8-4ec9-9191-ce8e4f620a1e.jpg",
+    "mobileUrl": "https://pics.meierq.com/meierq/System/74691366-1329-4636-bd10-5b73cf5093be.jpg",
+    "link": "https://www.meierq.com/zh-tw/recent",
+    "text": "",
+    "alt": ""
+  }
+]
