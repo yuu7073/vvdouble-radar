@@ -224,12 +224,12 @@
       "id": "9072",
       "name": "SHOP ALL",
       "url": "https://www.mercci22.com/zh-tw/market/n/9072?c=17320",
-      "price": 1200,
+      "price": null,
       "origPrice": null,
       "img": "",
       "sold": null,
       "firstSeen": "2026-09-28",
-      "priceChanged": "2026-12-14"
+      "priceChanged": "2026-12-30"
     },
     "9158": {
       "id": "9158",
@@ -2487,5 +2487,5 @@
       "thumb": "img/mercci22/9595.jpg"
     }
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-30"
 }

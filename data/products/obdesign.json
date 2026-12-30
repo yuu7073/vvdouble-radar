@@ -764,12 +764,13 @@
       "id": "10178375",
       "name": "氣質打褶圓領珍珠釦上衣",
       "url": "https://www.obdesign.com.tw/SalePage/Index/10178375",
-      "price": 599,
+      "price": 227,
       "origPrice": null,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/SalePage/10178375/0/639340387291970000?v=1",
       "sold": null,
       "firstSeen": "2026-12-28",
-      "thumb": "img/obdesign/10178375.jpg"
+      "thumb": "img/obdesign/10178375.jpg",
+      "priceChanged": "2026-12-30"
     },
     "10190879": {
       "id": "10190879",
@@ -2045,12 +2046,13 @@
       "id": "11381741",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11381741",
-      "price": 799,
+      "price": 427,
       "origPrice": null,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105920/ratioOneToOne/639328597921835710?v=1",
       "sold": null,
       "firstSeen": "2026-12-28",
-      "thumb": "img/obdesign/11381741.jpg"
+      "thumb": "img/obdesign/11381741.jpg",
+      "priceChanged": "2026-12-30"
     },
     "11381746": {
       "id": "11381746",
@@ -2112,12 +2114,13 @@
       "id": "11381770",
       "name": "productBadgeImage_//img.91app.com/webapi/imagesV3/Cropped/Pr",
       "url": "https://www.obdesign.com.tw/SalePage/Index/11381770",
-      "price": 799,
+      "price": 427,
       "origPrice": null,
       "img": "https://img.91app.com/webapi/imagesV3/Cropped/ProductBadge/105920/ratioOneToOne/639328597921835710?v=1",
       "sold": null,
       "firstSeen": "2026-12-28",
-      "thumb": "img/obdesign/11381770.jpg"
+      "thumb": "img/obdesign/11381770.jpg",
+      "priceChanged": "2026-12-30"
     },
     "11381776": {
       "id": "11381776",
@@ -9576,5 +9579,5 @@
       "thumb": "img/obdesign/12419853.jpg"
     }
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-30"
 }
