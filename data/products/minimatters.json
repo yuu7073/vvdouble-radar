@@ -1235,6 +1235,17 @@
       "sold": null,
       "firstSeen": "2026-12-23"
     },
+    "2612160017": {
+      "id": "2612160017",
+      "name": "拉拉熊點點襪三件組",
+      "url": "https://www.minimatters.com.tw/Product?SaleID=2612160017&ColorID=007",
+      "price": 320,
+      "origPrice": null,
+      "img": "https://photo.minimatters.com.tw/Photo/07020034/07020034-007-01-1.jpg",
+      "sold": null,
+      "firstSeen": "2026-12-31",
+      "thumb": "img/minimatters/2612160017.jpg"
+    },
     "2612160018": {
       "id": "2612160018",
       "name": "拉拉熊印花摺疊購物袋",
@@ -1280,5 +1291,5 @@
       "thumb": "img/minimatters/2612160023.jpg"
     }
   },
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-31"
 }

@@ -1,0 +1,394 @@
+{
+  "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/ProductList?item1=00",
+  "count": 42,
+  "fresh": [
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013604",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200222",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200330",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021831",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01025927",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=02060156",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04011900",
+    "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102104"
+  ],
+  "items": [
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01013604&Page=1",
+      "name": "配色點點針織毛衣附圍巾 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01013604&Page=1",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01013604/01013604.jpg",
+      "sold": "215"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01025943&Page=1",
+      "name": "格紋磨毛單口袋寬版襯衫 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01025943&Page=1",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01025943/01025943.jpg",
+      "sold": "192"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01071240&Page=1",
+      "name": "花紗半門襟連帽寬版針織毛衣 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01071240&Page=1",
+      "price": 650,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01071240/01071240.jpg",
+      "sold": "159"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01087358&Page=1",
+      "name": "格紋木耳邊荷葉造型短洋裝 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01087358&Page=1",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01087358/01087358.jpg",
+      "sold": "209"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01087396&Page=1",
+      "name": "植絨小花翻領半門襟造型短洋裝",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01087396&Page=1",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01087396/01087396.jpg",
+      "sold": "134"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099957&Page=1",
+      "name": "素面合身短版高領上衣-白 S/M",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099957&Page=1",
+      "price": 450,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01099957/01099957.jpg",
+      "sold": "167"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099958&Page=1",
+      "name": "素面合身短版高領上衣-黑 S/M",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099958&Page=1",
+      "price": 450,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01099958/01099958.jpg",
+      "sold": "151"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099959&Page=1",
+      "name": "素面合身短版高領上衣-咖 S/M",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099959&Page=1",
+      "price": 450,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01099959/01099959.jpg",
+      "sold": "125"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099960&Page=1",
+      "name": "素面合身短版高領上衣-深花灰 S/M",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01099960&Page=1",
+      "price": 450,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01099960/01099960.jpg",
+      "sold": "137"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111063&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-深藍",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111063&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111063/01111063.jpg",
+      "sold": "95"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111064&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-深灰",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111064&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111064/01111064.jpg",
+      "sold": "108"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111065&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-咖",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111065&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111065/01111065.jpg",
+      "sold": "106"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111066&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-花灰",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111066&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111066/01111066.jpg",
+      "sold": "101"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111067&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-藍",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111067&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111067/01111067.jpg",
+      "sold": "80"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111068&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-紫",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111068&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111068/01111068.jpg",
+      "sold": "87"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111069&Page=1",
+      "name": "素面內刷毛圓領寬版衛衣-綠",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01111069&Page=1",
+      "price": 607,
+      "origPrice": 690,
+      "img": "https://photo.queenshop.com.tw/01111069/01111069.jpg",
+      "sold": "83"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200108&Page=1",
+      "name": "素面磨毛側綁帶寬領長袖上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200108&Page=1",
+      "price": 695,
+      "origPrice": 790,
+      "img": "https://photo.queenshop.com.tw/01200108/01200108.jpg",
+      "sold": "121"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200144&Page=1",
+      "name": "立體毛絨提花綁帶罩衫背心 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200144&Page=1",
+      "price": 590,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200144/01200144.jpg",
+      "sold": "173"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200165&Page=1",
+      "name": "拼接配色木耳邊內磨毛高領上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200165&Page=1",
+      "price": 490,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200165/01200165.jpg",
+      "sold": "227"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200174&Page=1",
+      "name": "配色條紋磨毛寬版上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200174&Page=1",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200174/01200174.jpg",
+      "sold": "187"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200239&Page=1",
+      "name": "條紋配色寬版圓領長袖上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200239&Page=1",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200239/01200239.jpg",
+      "sold": "200"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200250&Page=1",
+      "name": "細條紋酒瓶領合身上衣",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200250&Page=1",
+      "price": 490,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200250/01200250.jpg",
+      "sold": "125"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200268&Page=1",
+      "name": "鏤空緹花兩件式排扣長袖背心上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200268&Page=1",
+      "price": 690,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200268/01200268.jpg",
+      "sold": "181"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200285&Page=1",
+      "name": "磨毛條紋半門襟連帽上衣 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200285&Page=1",
+      "price": 695,
+      "origPrice": 790,
+      "img": "https://photo.queenshop.com.tw/01200285/01200285.jpg",
+      "sold": "108"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200295&Page=1",
+      "name": "蕾絲拼接綁帶設計假兩件上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200295&Page=1",
+      "price": 590,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200295/01200295.jpg",
+      "sold": "207"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200314&Page=1",
+      "name": "蝴蝶餅印圖配色花邊連帽衛衣 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200314&Page=1",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200314/01200314.jpg",
+      "sold": "166"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200321&Page=1",
+      "name": "英文字刺繡荷葉磨毛寬版連帽衛衣",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=01200321&Page=1",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200321/01200321.jpg",
+      "sold": "118"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02011249&Page=1",
+      "name": "小花造型排釦針織毛衣外套 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02011249&Page=1",
+      "price": 850,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/02011249/02011249.jpg",
+      "sold": "166"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02071742&Page=1",
+      "name": "立領大口袋麂皮造型寬版外套 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02071742&Page=1",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/02071742/02071742.jpg",
+      "sold": "196"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02071755&Page=1",
+      "name": "素面洗水造型短版連帽外套 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=02071755&Page=1",
+      "price": 1280,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/02071755/02071755.jpg",
+      "sold": "115"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=03030285&Page=1",
+      "name": "刷破格紋不規則五分裙 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=03030285&Page=1",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/03030285/03030285.jpg",
+      "sold": "145"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=03030288&Page=1",
+      "name": "光澤絨面傘擺五分裙 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?item1=11&item2=00&item3=QS&SaleID=03030288&Page=1",
+      "price": 550,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/03030288/03030288.jpg",
+      "sold": "179"
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013604",
+      "name": "配色點點針織毛衣附圍巾 兩色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01013604",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01013604/01013604-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200222",
+      "name": "經典圓領配色條紋寬版長袖上衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200222",
+      "price": 590,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200222/01200222-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200330",
+      "name": "棉花糖 素面酒瓶領發熱合身上衣-白 S/M/L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01200330",
+      "price": 490,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01200330/01200330-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021831",
+      "name": "立體毛感蕾絲緹花蛋糕長裙",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=03021831",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/03021831/03021831-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01025927",
+      "name": "棉花糖 立體緹花腰抽繩襯衫 兩色售 S/M/L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01025927",
+      "price": 850,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01025927/01025927-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=02060156",
+      "name": "翻領大口袋寬版皮革外套-黑",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=02060156",
+      "price": 1380,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/02060156/02060156-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102101",
+      "name": "棉花糖 反摺格紋拼接繭型長褲 兩色售 S-2XL",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102101",
+      "price": 980,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/04102101/04102101-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01060096",
+      "name": "配色條紋半門襟Polo領針織毛衣 三色售",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=01060096",
+      "price": 890,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/01060096/01060096-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04011900",
+      "name": "復古刷色低腰造型喇叭褲 XS/S/M/L",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04011900",
+      "price": 790,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/04011900/04011900-h.jpg",
+      "sold": null
+    },
+    {
+      "id": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102104",
+      "name": "棉花糖 素面內磨毛保暖內搭褲 兩色售 M-XXL",
+      "url": "https://www.queenshop.com.tw/zh-TW/QueenShop/Product?SaleID=04102104",
+      "price": 550,
+      "origPrice": null,
+      "img": "https://photo.queenshop.com.tw/04102104/04102104-h.jpg",
+      "sold": null
+    }
+  ]
+}

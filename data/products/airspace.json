@@ -3792,12 +3792,13 @@
       "id": "TW2741829006",
       "name": "撞色條紋翻領落肩長袖寬版珊瑚絨毛衣",
       "url": "https://www.airspaceonline.com/tw/zh-hant/product/TW2741829006/996",
-      "price": 990,
+      "price": 1080,
       "origPrice": null,
       "img": "https://images.airspaceonline.com/photo/2741829006/2de1c490-18a0-4f4d-8ad5-9cb2ef027029.webp",
       "sold": null,
       "firstSeen": "2026-12-28",
-      "thumb": "img/airspace/TW2741829006.webp"
+      "thumb": "img/airspace/TW2741829006.webp",
+      "priceChanged": "2026-12-31"
     },
     "TW2741829005": {
       "id": "TW2741829005",
@@ -4031,5 +4032,5 @@
       "thumb": "img/airspace/TW2740126001.webp"
     }
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-31"
 }

@@ -1599,12 +1599,13 @@
       "id": "14421",
       "name": "珍珠絨面細肩帶背心",
       "url": "https://www.meierq.com/zh-tw/market/n/14421?c=37884",
-      "price": 590,
+      "price": 690,
       "origPrice": 690,
       "img": "https://pics.meierq.com/meierq/ProductCovers/15ee9b5a-484a-406b-a924-2968d3d05980_w886_h1128.jpg",
       "sold": null,
       "firstSeen": "2026-12-22",
-      "thumb": "img/meierq/14421.jpg"
+      "thumb": "img/meierq/14421.jpg",
+      "priceChanged": "2026-12-31"
     },
     "14423": {
       "id": "14423",
@@ -2125,5 +2126,5 @@
       "thumb": "img/meierq/14534.jpg"
     }
   },
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
 }
