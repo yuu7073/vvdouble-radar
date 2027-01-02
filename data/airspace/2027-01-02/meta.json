@@ -1,0 +1,14 @@
+{
+  "brand": "airspace",
+  "name": "AIRSPACE",
+  "date": "2027-01-02",
+  "home": "https://www.airspaceonline.com/tw/zh-hant",
+  "newPageUrl": "https://www.airspaceonline.com/tw/zh-hant/productlist/air-space?isnewarrival=true",
+  "title": "AIR SPACE",
+  "scale": 2,
+  "pendingImages": {
+    "pc": 0,
+    "m": 0
+  },
+  "capturedAt": "2027-01-02T08:11:24.119Z"
+}
